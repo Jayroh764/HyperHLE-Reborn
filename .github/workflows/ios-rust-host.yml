@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   device-build:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
@@ -33,7 +33,7 @@ jobs:
           if-no-files-found: warn
 
   simulator-launch:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
