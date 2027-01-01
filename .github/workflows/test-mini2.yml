@@ -1,0 +1,12 @@
+name: Test mini2
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/test-mini2.yml"]
+
+jobs:
+  one:
+    runs-on: macos-latest
+    steps:
+      - run: uname -m
