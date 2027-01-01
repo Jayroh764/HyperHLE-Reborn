@@ -1,0 +1,35 @@
+name: Finalize fork files
+
+on:
+  push:
+    branches: ["ios-rust-host"]
+    paths:
+      - ".github/ios-fork-files/**"
+      - ".github/workflows/ios-finalize.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decode files and push
+        run: |
+          set -euo pipefail
+          decode() {
+            tr -d '\r\n' < "$1" | base64 -d | gzip -d > "$2"
+          }
+          decode .github/ios-fork-files/package.py.gz.b64 platform/ios/scripts/package-rust-host.py
+          decode .github/ios-fork-files/workflow.yml.gz.b64 .github/workflows/ios-rust-host.yml
+          decode .github/ios-fork-files/main.rs.gz.b64 platform/ios/rust-host/src/main.rs
+          git add platform/ios/scripts/package-rust-host.py .github/workflows/ios-rust-host.yml platform/ios/rust-host/src/main.rs
+          git rm -rq .github/ios-fork-files .github/workflows/ios-finalize.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add pure-Rust iOS host CI workflow and package script [skip ci]"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
