@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   device-build:
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
@@ -37,7 +37,7 @@ jobs:
           if-no-files-found: warn
 
   simulator-launch:
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
