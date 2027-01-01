@@ -1,24 +1,40 @@
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/.com.apple.mobile_container_manager.metadata.plist
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/Saved Application State
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/Saved Application State/com.klugklug.hyperhle.savedState
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/Saved Application State/com.klugklug.hyperhle.savedState/KnownSceneSessions
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/Preferences
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/SplashBoard
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/SplashBoard/Snapshots
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/SplashBoard/Snapshots/com.klugklug.hyperhle - {DEFAULT GROUP}
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Library/Caches
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_achievements.sqlite3
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_achievements.sqlite3-shm
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_apps
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_apps/README.txt
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_achievements.sqlite3-wal
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_options.txt
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_sqlite
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_log.txt
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/HyperHLE_wallpaper.png
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/app_scan_cache.json
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/Documents/OPTIONS_HELP.txt
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/tmp
-/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/75B08F1C-2F2E-42A5-99E5-E710D9E45C95/SystemData
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/.com.apple.mobile_container_manager.metadata.plist
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/Saved Application State
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/Saved Application State/com.klugklug.hyperhle.savedState
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/Saved Application State/com.klugklug.hyperhle.savedState/KnownSceneSessions
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/Preferences
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/SplashBoard
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/SplashBoard/Snapshots
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/SplashBoard/Snapshots/sceneID:com.klugklug.hyperhle-default
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/SplashBoard/Snapshots/com.klugklug.hyperhle - {DEFAULT GROUP}
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Library/Caches
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_achievements.sqlite3
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_achievements.sqlite3-shm
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps/game.ipa
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps/README.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_achievements.sqlite3-wal
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_options.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sqlite
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/image_cache
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/image_cache/10602354727546176900.rgba
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/image_cache/9260048289266960583.rgba
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero/AppSandbox
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero/bundle_cow
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero/Library
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero/root
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero/Documents
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sandbox/com.activision.guitarhero/tmp
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_auto_launch.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_log.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_last_app.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_wallpaper.png
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/app_scan_cache.json
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/OPTIONS_HELP.txt
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_achievements.sqlite3.backup
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/tmp
+/Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/SystemData

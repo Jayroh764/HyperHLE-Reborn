@@ -1,0 +1,22 @@
+HyperHLE UNOFFICIAL v2.0.0 (55483ef-dirty)
+Built from branch "ios-rust-host" of "Jayroh764/HyperHLE-Reborn" by GitHub Actions workflow run https://github.com/Jayroh764/HyperHLE-Reborn/actions/runs/53198408425.
+
+HyperHLE: Base path for HyperHLE files: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents
+HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps/README.txt
+No app specified, opening app picker. Use the --help flag to see command-line usage.
+Auto-launching: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps/game.ipa
+App bundle info:
+- Display name: Guitar Hero
+- Version: 1.0
+- Identifier: com.activision.guitarhero
+- Internal name (canonical): guitarhero.app
+- Minimum OS version: 3.0
+- Required device capabilities: (not specified)
+- Device family: iPhone
+
+No options found for this app in HyperHLE_default_options.txt
+No options found for this app in /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_options.txt
+
+HyperHLE: Effective compatibility options for com.activision.guitarhero: dladdr=true, rotation_fix=false, fix_movie_player=false, skip_movie_player=false, fix_text=false, force_composition=false, no_gles3=false, legacy_gles_buffers=false, landscape_uiscreen_bounds=false, present_rotate=None
+HyperHLE::environment: iPhone3GS device family is chosen.
+HyperHLE::bundle: Using launch image: /var/mobile/Applications/00000000-0000-0000-0000-000000000000/guitarhero.app/Default.png

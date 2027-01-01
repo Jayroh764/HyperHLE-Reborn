@@ -1,0 +1,3 @@
+pid=43104
+picker_opens=2
+auto_launches=1
