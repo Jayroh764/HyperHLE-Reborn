@@ -53,17 +53,22 @@ unsafe extern "C" fn run_emulator(_argc: c_int, _argv: *mut *mut c_char) -> c_in
         }
         Err(_) => {
             eprintln!("HyperHLE panicked; see the log above for the cause");
-          2
+            2
         }
     };
 
-    // With the `rust-host` feature, the core reopens the app picker after a g
-    // guest session ends. Reaching here meansHXÚÙ\ˆ]Ù[ˆÛİ[›İ[‹ˆËÈÛÈ^][œİXYÙˆX]š[™ÈHœ›Ş™[ˆÚ[™İÈ™Z[™ˆ™\ÜÚ[™ÈH\XÛÛ‚ˆËÈYØZ[ˆİ\ÈHœ™\Ú][˜Ú\ˆ›ØÙ\ÜË‚ˆİœ›ØÙ\ÜÎ™^]
-İ]\ÊNÂŸB‚™›ˆXZ[Š
-HÂˆ]]]\™İˆHÔ“ÑÔSWÓSQK˜\×ÜŠ
-H\È
-›]]×ØÚ\‹İœ›[Û]]
+    // With the `rust-host` feature, the core reopens the app picker after a
+    // guest session ends. Reaching here means the picker itself could not run,
+    // so exit instead of leaving a frozen window behind. Pressing the app icon
+    // again starts a fresh launcher process.
+    std::process::exit(status);
+}
 
-WNÂˆËÈÑÕRRÚ][\Ù\È›İ™]\›ˆ[[H›ØÙ\ÜÈ^]ËÛÈH]\˜[ˆËÈ[™\ÈİXÚÈ\œ˜^Hİ^H[]™H›Üˆ]™\H\ÙK‚ˆ[œØY™HÂˆÑÕRRÚ][\
-K\™İ‹˜\×Û]]ÜŠ
-KÛÛYJ[—Ù[][]ÜŠJNÂˆBŸB
+fn main() {
+    let mut argv = [PROGRAM_NAME.as_ptr() as *mut c_char, std::ptr::null_mut()];
+    // SDL_UIKitRunApp does not return until the process exits, so the literal
+    // and this stack array stay alive for every use.
+    unsafe {
+        SDL_UIKitRunApp(1, argv.as_mut_ptr(), Some(run_emulator));
+    }
+}
