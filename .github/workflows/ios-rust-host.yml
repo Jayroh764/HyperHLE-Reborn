@@ -1,0 +1,53 @@
+name: iOS pure-Rust host build and launch
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["ios-rust-host"]
+    paths:
+      - ".github/workflows/ios-rust-host.yml"
+      - "platform/ios/**"
+      - "src/**"
+      - "Cargo.toml"
+      - "Cargo.lock"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: ios-rust-host-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  device-build:
+    runs-on: macos-15
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build and verify arm64 device app
+        run: bash platform/ios/scripts/ci-rust-host.sh device
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: HyperHLE-iOS-rust-device
+          path: ios-rust-host-results/device
+          if-no-files-found: warn
+
+  simulator-launch:
+    runs-on: macos-15
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build, launch and test simulator app
+        run: bash platform/ios/scripts/ci-rust-host.sh simulator
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-rust-host-simulator-launch
+          path: ios-rust-host-results/simulator
+          if-no-files-found: warn
