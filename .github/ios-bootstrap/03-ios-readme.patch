@@ -1,0 +1,52 @@
+diff --git a/platform/ios/README.md b/platform/ios/README.md
+index 91fc531..f98bf46 100644
+--- a/platform/ios/README.md
++++ b/platform/ios/README.md
+@@ -4,6 +4,47 @@ A native iOS app that runs the HyperHLE core on modern iPhones and iPads. It
+ plays supported 32-bit iPhone OS games through high-level emulation and the
+ Dynarmic JIT. No games or Apple software are included.
+ 
++## Pure-Rust host
++
++This fork adds an alternative host in `platform/ios/rust-host` that replaces
++the Swift/Objective-C app layer with one Rust executable. It uses the core's
++built-in Rust app picker as its launcher: every cold start opens the launcher,
++and a game returns to it when it exits. It targets 64-bit iPhones and iPads
++(arm64, iOS/iPadOS 15 or newer).
++
++This does **not** add 64-bit guest emulation. Games are still 32-bit iPhone OS
++and iOS apps. The core also still uses C/C++ dependencies (Dynarmic, SDL2,
++OpenAL Soft and libxml2); only the app host and launcher layer are Rust, not
++those libraries.
++
++Build and package the unsigned IPA:
++
++```sh
++git submodule update --init
++rustup target add aarch64-apple-ios
++sh platform/ios/scripts/build-rust-host.sh Release
++```
++
++The result is `dist/HyperHLE-iOS-rust-unsigned.ipa`. The script needs Cargo,
++CMake, Ninja, Python 3, Boost headers in `vendor/boost` (or
++`TOUCHHLE_BOOST_ROOT`) and an iPhoneOS SDK. It does not call `xcodebuild`.
++It accepts a third-party Xcode-compatible toolchain such as
++[iNIX](https://github.com/DynacomSolutions/iNIX): inside an iNIX environment
++whose `xcrun --sdk iphoneos --show-sdk-path` works, run the same command.
++Xcode-compatible tools replace the build driver only; Apple's SDK, a signing
++identity and a device are still required.
++
++The launcher is the core's Rust app picker. It opens on every cold start and
++after a game exits. If iOS only resumes a backgrounded app, it stays on the
++current screen; force-quit the app to return to the picker.
++
++The Rust host has no Swift-only features: there is no in-app "Import Game"
++button and no JIT prompt. Copy decrypted `.ipa` files into
++**Files → On My iPhone/iPad → HyperHLE → HyperHLE_apps**, then open HyperHLE.
++Enable JIT with StikDebug, TrollStore or AltJIT before starting a game, as
++described above. Sign the unsigned IPA with AltStore, SideStore, Sideloadly or
++another signer before installing it.
++
+ The iOS app, its build scripts and its packaging come from
+ [Applesauce](https://github.com/johnny901901901/Applesauce), an unaffiliated
+ iOS port of touchHLE and HyperHLE. This directory is that host app, rebranded
