@@ -1,0 +1,10 @@
+build/rust-host-iphonesimulator/HyperHLE.app/HyperHLE:
+Load command 10
+      cmd LC_BUILD_VERSION
+  cmdsize 32
+ platform IOSSIMULATOR
+    minos 15.0
+      sdk 26.5
+   ntools 1
+     tool LD
+  version 1267.0

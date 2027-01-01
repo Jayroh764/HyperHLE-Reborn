@@ -1,0 +1,2 @@
+build/rust-host-iphonesimulator/HyperHLE.app/HyperHLE:                       Mach-O 64-bit executable x86_64
+build/rust-host-iphonesimulator/HyperHLE.app/Frameworks/libSDL2-2.0.0.dylib: Mach-O 64-bit dynamically linked shared library x86_64
