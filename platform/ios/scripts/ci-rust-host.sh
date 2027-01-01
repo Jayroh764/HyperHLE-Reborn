@@ -247,7 +247,7 @@ launch_game_and_test_background() {
     returned=0
     for _ in $(seq 1 90); do
         if [ -f "$log" ] \
-            && grep -q 'App returned from the background; reopening the app picker' "$log"; then
+            && grep -q 'App returned from the background; saving app state before reopening the app picker' "$log"; then
             returned=1
             break
         fi
