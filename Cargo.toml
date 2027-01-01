@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 [workspace]
-members = ["platform/ios/rust-entry"]
+members = ["platform/ios/rust-entry", "platform/ios/rust-host"]
 
 [workspace.package]
 version = "2.0.0"
@@ -41,6 +41,10 @@ dynamic-sdl = [
     "touchHLE_openal_soft_wrapper/static",
     "touchHLE_libxml2_wrapper/static",
 ]
+# Build the iOS app as one Rust executable (platform/ios/rust-host) instead of
+# a dylib loaded by the Swift host. The core's own app picker is the launcher,
+# so a guest session returns to it instead of ending the process.
+rust-host = []
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 

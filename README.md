@@ -16,7 +16,7 @@ In the app picker, hold an icon until the icons jiggle. Then:
 
 ## Platforms and features
 
-- Builds for Android, iOS, Windows, macOS, and Linux. The iOS app comes from [Applesauce](https://github.com/johnny901901901/Applesauce); see [`platform/ios`](platform/ios/README.md).
+- Builds for Android, iOS, Windows, macOS, and Linux. The iOS app comes from [Applesauce](https://github.com/johnny901901901/Applesauce); see [`platform/ios`](platform/ios/README.md). A pure-Rust iOS host with the core's own launcher and no Swift/Objective-C app code is also available in [`platform/ios/rust-host`](platform/ios/rust-host).
 - Virtual iPhone and iPad device profiles.
 - Android touch input and fullscreen/orientation handling.
 - [Keyboard and mouse controls](#desktop-controls) with an in-game editor on Windows, Linux, and macOS.
