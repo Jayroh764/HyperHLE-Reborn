@@ -15,10 +15,6 @@ permissions:
   contents: write
   actions: read
 
-concurrency:
-  group: ios-rust-host-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   device-build:
     runs-on: macos-latest
