@@ -1,0 +1,17 @@
+[package]
+name = "hyperhle-ios-host"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "hyperhle-ios-host"
+path = "src/main.rs"
+
+[dependencies]
+# The whole emulator, linked into one executable. The Swift/Objective-C host is
+# not involved: the app's launcher is the core's own Rust app picker.
+touchHLE = { path = "../../..", default-features = false, features = [
+    "dynamic-sdl",
+    "rust-host",
+] }
