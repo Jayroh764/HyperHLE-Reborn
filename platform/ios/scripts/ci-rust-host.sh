@@ -173,6 +173,124 @@ launch_simulator() {
     echo "Cold-start picker is visible and the app is still running (PID $pid)."
 }
 
+launch_game_and_test_background() {
+    local data log game_ipa apps launch_out game_pid auto found foreground_out fg_pid returned
+    data=$(xcrun simctl get_app_container "$DEVICE" "$APP_ID" data)
+    log="$data/Documents/HyperHLE_log.txt"
+
+    # The cold-start picker test above leaves the app on its lock screen.
+    # Terminate it before installing a game and launching with auto-launch.
+    xcrun simctl terminate "$DEVICE" "$APP_ID" || true
+    sleep 2
+
+    game_ipa="build/ci-guitar-hero.ipa"
+    mkdir -p build
+    if [ ! -s "$game_ipa" ]; then
+        curl -fLSs --retry 4 --retry-delay 5 --connect-timeout 30 --max-time 1800 \
+            "https://archive.org/download/ios-ipa-collection/Guitar%20Hero%200.1.0.ipa" \
+            -o "$game_ipa"
+    fi
+    test -s "$game_ipa"
+    apps="$data/Documents/HyperHLE_apps"
+    mkdir -p "$apps"
+    rm -rf "$apps"/*
+    cp "$game_ipa" "$apps/game.ipa"
+    printf 'game.ipa' > "$data/Documents/HyperHLE_auto_launch.txt"
+    rm -f "$log"
+
+    launch_out=$(xcrun simctl launch "$DEVICE" "$APP_ID" 2>&1)
+    echo "$launch_out" | tee "$OUT/launch-game.txt"
+    game_pid=$(printf '%s\n' "$launch_out" \
+        | sed -n 's/^.*: \([0-9][0-9]*\)$/\1/p' | tail -n 1)
+    test -n "$game_pid"
+    echo "$game_pid" > "$OUT/game.pid"
+
+    auto=0
+    for _ in $(seq 1 120); do
+        if [ -f "$log" ] && grep -q 'Auto-launching:' "$log"; then
+            auto=1
+            break
+        fi
+        if ! kill -0 "$game_pid" 2>/dev/null; then
+            echo "HyperHLE process $game_pid exited before auto-launching the game" \
+                | tee "$OUT/background-error.txt"
+            break
+        fi
+        sleep 1
+    done
+    if [ -f "$log" ]; then cp "$log" "$OUT/HyperHLE_log-game.txt"; fi
+    if [ "$auto" -ne 1 ]; then
+        echo "Auto-launch marker was not found in the app log." >&2
+        exit 1
+    fi
+    sleep 8
+    kill -0 "$game_pid"
+
+    # Put HyperHLE in the background by opening Settings, then bring the
+    # same process back to the foreground and expect the launcher again.
+    xcrun simctl launch "$DEVICE" com.apple.Preferences \
+        > "$OUT/launch-settings.txt" 2>&1 || true
+    sleep 5
+    kill -0 "$game_pid"
+    xcrun simctl io "$DEVICE" screenshot "$OUT/game-backgrounded.png" || true
+
+    foreground_out=$(xcrun simctl launch "$DEVICE" "$APP_ID" 2>&1 || true)
+    echo "$foreground_out" | tee "$OUT/launch-foreground.txt"
+    fg_pid=$(printf '%s\n' "$foreground_out" \
+        | sed -n 's/^.*: \([0-9][0-9]*\)$/\1/p' | tail -n 1)
+    if [ -n "$fg_pid" ] && [ "$fg_pid" != "$game_pid" ]; then
+        echo "The app process changed from $game_pid to $fg_pid on return." \
+            | tee "$OUT/background-error.txt"
+        exit 1
+    fi
+
+    returned=0
+    for _ in $(seq 1 90); do
+        if [ -f "$log" ] \
+            && grep -q 'App returned from the background; reopening the app picker' "$log"; then
+            returned=1
+            break
+        fi
+        if ! kill -0 "$game_pid" 2>/dev/null; then
+            echo "HyperHLE process $game_pid exited while returning from the background" \
+                | tee "$OUT/background-error.txt"
+            break
+        fi
+        sleep 1
+    done
+    sleep 4
+    xcrun simctl io "$DEVICE" screenshot "$OUT/picker-returned.png" || true
+    if [ -f "$log" ]; then cp "$log" "$OUT/HyperHLE_log-background.txt"; fi
+    if [ "$returned" -ne 1 ]; then
+        echo "Background-return picker marker was not found in the app log." >&2
+        exit 1
+    fi
+    kill -0 "$game_pid"
+    found=$(grep -c 'No app specified, opening app picker' "$log" || true)
+    local picker_opens=$found
+    found=$(grep -c 'Auto-launching:' "$log" || true)
+    local auto_launches=$found
+    {
+        echo "pid=$game_pid"
+        echo "picker_opens=$picker_opens"
+        echo "auto_launches=$auto_launches"
+    } > "$OUT/background-check.txt"
+    if [ "$picker_opens" -lt 2 ]; then
+        echo "The app picker did not open again after returning from the background." >&2
+        exit 1
+    fi
+    if [ "$auto_launches" -ne 1 ]; then
+        echo "The game auto-launched $auto_launches times instead of once." >&2
+        exit 1
+    fi
+    if grep -Eq 'panicked at|fatal error|HyperHLE failed|HyperHLE panicked' "$log"; then
+        echo "The app log contains a crash or failure after returning from the background." >&2
+        grep -nE 'panicked at|fatal error|HyperHLE failed|HyperHLE panicked' "$log" >&2 || true
+        exit 1
+    fi
+    echo "Background return reopened the picker in the same process (PID $game_pid)."
+}
+
 collect_simulator_diagnostics() {
     mkdir -p "$OUT"
     if [ -z "$DEVICE" ]; then
@@ -216,6 +334,13 @@ summarise_simulator() {
         echo "### interesting log lines"
         grep -nEi 'No app specified|app picker|Auto-launching|returning|error|warning|fatal|panic|unsupported|first call|render' \
             "$OUT/HyperHLE_log-cold.txt" 2>/dev/null | head -200 | cut -c 1-500 || true
+        echo
+        echo "### background check"
+        cat "$OUT/background-check.txt" "$OUT/background-error.txt" 2>/dev/null || true
+        echo
+        echo "### background log interesting lines"
+        grep -nEi 'No app specified|app picker|Auto-launching|returned from the background|saving app state|error|warning|fatal|panic' \
+            "$OUT/HyperHLE_log-background.txt" 2>/dev/null | head -200 | cut -c 1-500 || true
         echo
         echo "### simulator log, errors"
         grep -nEi 'hyperhle|fatal|crash|assert|dyld|Library not loaded' "$OUT/simulator.log" 2>/dev/null \
@@ -280,4 +405,5 @@ if [ "$JOB" = device ]; then
 else
     build_simulator
     launch_simulator
+    launch_game_and_test_background
 fi

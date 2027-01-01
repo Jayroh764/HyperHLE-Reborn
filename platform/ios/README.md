@@ -34,9 +34,10 @@ whose `xcrun --sdk iphoneos --show-sdk-path` works, run the same command.
 Xcode-compatible tools replace the build driver only; Apple's SDK, a signing
 identity and a device are still required.
 
-The launcher is the core's Rust app picker. It opens on every cold start and
-after a game exits. If iOS only resumes a backgrounded app, it stays on the
-current screen; force-quit the app to return to the picker.
+The launcher is the core's Rust app picker. It opens on every cold start, after
+a game exits, and whenever the app comes back from the background. Returning
+from the background closes any running game and reopens the picker in the same
+process.
 
 The Rust host has no Swift-only features: there is no in-app "Import Game"
 button and no JIT prompt. Copy decrypted `.ipa` files into

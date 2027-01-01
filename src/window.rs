@@ -1431,6 +1431,11 @@ pub struct Window {
     window: sdl2::video::Window,
     event_pump: sdl2::EventPump,
     event_queue: VecDeque<Event>,
+    /// True after the OS reported that the app entered the background.
+    app_in_background: bool,
+    /// True after the app came back from the background, until the
+    /// environment consumes it to reopen the pure-Rust iOS picker.
+    returned_from_background: bool,
     overlay_touches: overlay_touches::OverlayTouches,
     touch_pacing: touch_pacing::TouchPacing,
     last_polled: Instant,
@@ -1881,6 +1886,8 @@ impl Window {
             window,
             event_pump,
             event_queue: VecDeque::new(),
+            app_in_background: false,
+            returned_from_background: false,
             touch_pacing: Default::default(),
             overlay_touches: Default::default(),
             auto_taps: {
@@ -2734,14 +2741,23 @@ impl Window {
                 }
                 E::AppDidEnterBackground { .. } => {
                     log_dbg!("Received app-did-enter-background event.");
+                    self.app_in_background = true;
                     Event::AppDidEnterBackground
                 }
                 E::AppWillEnterForeground { .. } => {
                     log_dbg!("Received app-will-enter-foreground event.");
+                    if self.app_in_background {
+                        self.app_in_background = false;
+                        self.returned_from_background = true;
+                    }
                     Event::AppWillEnterForeground
                 }
                 E::AppDidEnterForeground { .. } => {
                     log_dbg!("Received app-did-become-active event.");
+                    if self.app_in_background {
+                        self.app_in_background = false;
+                        self.returned_from_background = true;
+                    }
                     Event::AppDidBecomeActive
                 }
                 E::AppTerminating { .. } => {
@@ -3078,6 +3094,12 @@ impl Window {
                     _ => return,
                 });
         }
+    }
+
+    /// Whether the app has just returned from the background. Consumes the
+    /// flag so it is only handled once.
+    pub fn take_background_return(&mut self) -> bool {
+        std::mem::take(&mut self.returned_from_background)
     }
 
     /// Pop an event from the queue (in FIFO order, except for high priority

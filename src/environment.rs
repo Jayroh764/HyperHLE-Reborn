@@ -171,7 +171,8 @@ pub static LAST_HOST_CALL_SYMBOL_LEN: std::sync::atomic::AtomicUsize =
 pub enum GuestTermination {
     Exit(i32),
     Signal(i32),
-    /// The desktop game window was closed; reopen the app picker.
+    /// The game session should end and reopen the app picker (the desktop
+    /// window was closed, or the Rust iOS host returned from the background).
     ReturnToPicker,
 }
 
@@ -2126,14 +2127,33 @@ impl Environment {
             }
 
             #[cfg(not(any(target_os = "android", target_os = "ios")))]
-            if !self.is_app_picker
+            let close_requested = !self.is_app_picker
                 && self.interrupted_main_context.is_none()
                 && self
                     .window
                     .as_ref()
-                    .is_some_and(|window| window.close_requested())
+                    .is_some_and(|window| window.close_requested());
+            #[cfg(any(target_os = "android", target_os = "ios"))]
+            let close_requested = false;
+            // The pure-Rust iOS host uses the app picker as its launcher, so a
+            // game must not stay on screen when the user comes back from the
+            // background. The picker itself has no game session to end.
+            let returned_from_background =
+                cfg!(all(target_os = "ios", feature = "rust-host"))
+                    && self
+                        .window
+                        .as_mut()
+                        .is_some_and(|window| window.take_background_return());
+            if !self.is_app_picker
+                && self.interrupted_main_context.is_none()
+                && (close_requested || returned_from_background)
             {
-                echo!("Game window closed; saving app state before returning to the app picker.");
+                let message = if returned_from_background {
+                    "App returned from the background; saving app state before reopening the app picker."
+                } else {
+                    "Game window closed; saving app state before returning to the app picker."
+                };
+                echo!("{}", message);
                 if !self.begin_return_to_picker(&mut curr_host_context) {
                     self.threads[self.current_thread].host_context = Some(curr_host_context);
                     return Some(GuestTermination::ReturnToPicker);
