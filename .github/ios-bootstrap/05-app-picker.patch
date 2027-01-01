@@ -1,0 +1,32 @@
+diff --git a/src/environment/app_picker.rs b/src/environment/app_picker.rs
+index fcc8d63..a6fff9f 100644
+--- a/src/environment/app_picker.rs
++++ b/src/environment/app_picker.rs
+@@ -198,13 +198,21 @@ fn remember_last_app_path(path: &Path) {
+ 
+ /// App picker entry point. `auto_launch` names an app to start without showing
+ /// the home screen, which is how CI (and the simulator) starts a game on a
+-/// device where tapping the icon is not scriptable.
+-pub fn app_picker(options: Options, show_lock_screen: bool) -> Result<(PathBuf, Vec<String>), String> {
++/// device where tapping the icon is not scriptable. `allow_auto_launch` is
++/// false when the picker reopens after a guest session, so a request for the
++/// cold start does not immediately launch the same app again.
++pub fn app_picker(
++    options: Options,
++    show_lock_screen: bool,
++    allow_auto_launch: bool,
++) -> Result<(PathBuf, Vec<String>), String> {
+     let apps_dir = paths::user_data_base_path().join(paths::APPS_DIR);
+-    if let Some(app_path) = auto_launch_app(&apps_dir) {
+-        echo!("Auto-launching: {}", app_path.display());
+-        let option_args = options_for_shortcut(&options, &app_path);
+-        return Ok((app_path, option_args));
++    if allow_auto_launch {
++        if let Some(app_path) = auto_launch_app(&apps_dir) {
++            echo!("Auto-launching: {}", app_path.display());
++            let option_args = options_for_shortcut(&options, &app_path);
++            return Ok((app_path, option_args));
++        }
+     }
+ 
+     let apps = if !apps_dir.is_dir() {

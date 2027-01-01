@@ -1,0 +1,42 @@
+diff --git a/src/lib.rs b/src/lib.rs
+index d533101..4fc3556 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -315,13 +315,18 @@ pub fn main<T: Iterator<Item = String>>(args: T) -> Result<Option<GuestTerminati
+     let mut returning_to_picker = false;
+     // A guest session can be followed by another one in the same process on
+     // both desktop and Android: the app picker already hands over to a game
+-    // that way, and the quick menu's "Exit emulator" uses the reverse. iOS
+-    // keeps its old behaviour, because there the forwarding entry point owns
+-    // the UI window.
+-    let can_return_to_picker = cfg!(not(target_os = "ios"));
++    // that way, and the quick menu's "Exit emulator" uses the reverse. The
++    // Swift iOS host keeps its old behaviour, because there the forwarding
++    // entry point owns the UI window. The pure-Rust iOS host (feature
++    // `rust-host`) has no separate host UI: the app picker is its launcher,
++    // so it must reopen after every guest session, however that session ended.
++    let rust_ios_host = cfg!(all(target_os = "ios", feature = "rust-host"));
++    let can_return_to_picker = cfg!(not(target_os = "ios")) || rust_ios_host;
+     loop {
+         let result = run_session(next_args.into_iter(), returning_to_picker)?;
+-        if can_return_to_picker && matches!(result, Some(GuestTermination::ReturnToPicker)) {
++        let reopen_picker = matches!(result, Some(GuestTermination::ReturnToPicker))
++            || (rust_ios_host && result.is_some());
++        if can_return_to_picker && reopen_picker {
+             next_args = vec![program.clone()];
+             returning_to_picker = true;
+         } else {
+@@ -484,8 +489,11 @@ fn run_session<T: Iterator<Item = String>>(
+         echo!(
+             "No app specified, opening app picker. Use the --help flag to see command-line usage."
+         );
+-        let (bundle_path, extra_options) =
+-            environment::app_picker::app_picker(options, !returning_to_picker)?;
++        let (bundle_path, extra_options) = environment::app_picker::app_picker(
++            options,
++            !returning_to_picker,
++            !returning_to_picker,
++        )?;
+         picker_option_args = extra_options;
+         bundle_path
+     };
