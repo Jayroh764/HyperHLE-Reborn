@@ -1,0 +1,16 @@
+name: Test mini3
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/test-mini3.yml"]
+
+jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: uname -m
+  macos26:
+    runs-on: macos-26
+    steps:
+      - run: uname -m
