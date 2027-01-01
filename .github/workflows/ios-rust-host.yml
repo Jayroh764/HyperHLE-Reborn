@@ -23,6 +23,63 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Compute submodule revision
+        id: submodules_rev
+        run: |
+          set -euo pipefail
+          {
+            git ls-tree HEAD vendor/SDL vendor/dynarmic vendor/openal-soft vendor/libxml2 vendor/stb
+            cat .gitmodules
+          } | shasum -a 256 \
+            | awk '{ print "revision=" substr($1, 1, 16) }' >> "$GITHUB_OUTPUT"
+      - name: Cache Boost headers
+        id: boost_cache
+        uses: actions/cache@v4
+        with:
+          path: vendor/boost
+          key: ios-boost-1_81_0-macos
+      - name: Cache submodule checkouts
+        id: submodule_cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            vendor/SDL
+            vendor/dynarmic
+            vendor/openal-soft
+            vendor/libxml2
+            vendor/stb
+            .git/modules
+          key: ios-submodules-${{ steps.submodules_rev.outputs.revision }}
+      - name: Cache CMake patched sources and SDL build
+        id: cmake_cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            build/sdl-ios-src
+            build/sdl-shared-*
+            build/dynarmic-ios-src
+          key: ios-cmake-${{ github.job }}-${{ runner.arch }}-${{ steps.submodules_rev.outputs.revision }}-${{ hashFiles('platform/ios/scripts/build-sdl-shared.sh', 'platform/ios/scripts/patched-source.sh', 'platform/ios/scripts/build-rust-host.sh', 'platform/ios/patches/*.patch', 'platform/ios/cmake/TouchHLEiOS.cmake') }}-${{ github.sha }}
+          restore-keys: |
+            ios-cmake-${{ github.job }}-${{ runner.arch }}-${{ steps.submodules_rev.outputs.revision }}-${{ hashFiles('platform/ios/scripts/build-sdl-shared.sh', 'platform/ios/scripts/patched-source.sh', 'platform/ios/scripts/build-rust-host.sh', 'platform/ios/patches/*.patch', 'platform/ios/cmake/TouchHLEiOS.cmake') }}-
+      - name: Cache Cargo registry and target builds
+        id: cargo_cache
+        uses: actions/cache@v4
+        with:
+          # The target directory also holds the CMake build trees created by
+          # the cmake crate for dynarmic, OpenAL Soft and libxml2.
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            build/rust-ios-host
+          key: ios-cargo-${{ github.job }}-${{ runner.arch }}-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
+          restore-keys: |
+            ios-cargo-${{ github.job }}-${{ runner.arch }}-${{ hashFiles('Cargo.lock') }}-
+      - name: Show cache status
+        run: |
+          echo "Boost: ${{ steps.boost_cache.outputs.cache-hit }}"
+          echo "Submodules: ${{ steps.submodule_cache.outputs.cache-hit }}"
+          echo "CMake: ${{ steps.cmake_cache.outputs.cache-hit }}"
+          echo "Cargo: ${{ steps.cargo_cache.outputs.cache-hit }}"
       - name: Build and verify arm64 device app
         run: bash platform/ios/scripts/ci-rust-host.sh device
       - uses: actions/upload-artifact@v4
@@ -39,6 +96,63 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Compute submodule revision
+        id: submodules_rev
+        run: |
+          set -euo pipefail
+          {
+            git ls-tree HEAD vendor/SDL vendor/dynarmic vendor/openal-soft vendor/libxml2 vendor/stb
+            cat .gitmodules
+          } | shasum -a 256 \
+            | awk '{ print "revision=" substr($1, 1, 16) }' >> "$GITHUB_OUTPUT"
+      - name: Cache Boost headers
+        id: boost_cache
+        uses: actions/cache@v4
+        with:
+          path: vendor/boost
+          key: ios-boost-1_81_0-macos
+      - name: Cache submodule checkouts
+        id: submodule_cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            vendor/SDL
+            vendor/dynarmic
+            vendor/openal-soft
+            vendor/libxml2
+            vendor/stb
+            .git/modules
+          key: ios-submodules-${{ steps.submodules_rev.outputs.revision }}
+      - name: Cache CMake patched sources and SDL build
+        id: cmake_cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            build/sdl-ios-src
+            build/sdl-shared-*
+            build/dynarmic-ios-src
+          key: ios-cmake-${{ github.job }}-${{ runner.arch }}-${{ steps.submodules_rev.outputs.revision }}-${{ hashFiles('platform/ios/scripts/build-sdl-shared.sh', 'platform/ios/scripts/patched-source.sh', 'platform/ios/scripts/build-rust-host.sh', 'platform/ios/patches/*.patch', 'platform/ios/cmake/TouchHLEiOS.cmake') }}-${{ github.sha }}
+          restore-keys: |
+            ios-cmake-${{ github.job }}-${{ runner.arch }}-${{ steps.submodules_rev.outputs.revision }}-${{ hashFiles('platform/ios/scripts/build-sdl-shared.sh', 'platform/ios/scripts/patched-source.sh', 'platform/ios/scripts/build-rust-host.sh', 'platform/ios/patches/*.patch', 'platform/ios/cmake/TouchHLEiOS.cmake') }}-
+      - name: Cache Cargo registry and target builds
+        id: cargo_cache
+        uses: actions/cache@v4
+        with:
+          # The target directory also holds the CMake build trees created by
+          # the cmake crate for dynarmic, OpenAL Soft and libxml2.
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            build/rust-ios-host
+          key: ios-cargo-${{ github.job }}-${{ runner.arch }}-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
+          restore-keys: |
+            ios-cargo-${{ github.job }}-${{ runner.arch }}-${{ hashFiles('Cargo.lock') }}-
+      - name: Show cache status
+        run: |
+          echo "Boost: ${{ steps.boost_cache.outputs.cache-hit }}"
+          echo "Submodules: ${{ steps.submodule_cache.outputs.cache-hit }}"
+          echo "CMake: ${{ steps.cmake_cache.outputs.cache-hit }}"
+          echo "Cargo: ${{ steps.cargo_cache.outputs.cache-hit }}"
       - name: Build, launch and test simulator app
         run: bash platform/ios/scripts/ci-rust-host.sh simulator
       - uses: actions/upload-artifact@v4
