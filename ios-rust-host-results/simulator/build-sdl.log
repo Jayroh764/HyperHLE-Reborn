@@ -383,7 +383,7 @@ to suppress it.
 -- Platform: iOS
 -- 64-bit:   TRUE
 -- Compiler: /usr/bin/cc
--- Revision: SDL-2.26.4-g55483ef6
+-- Revision: SDL-2.26.4-g24ba1f38
 -- 
 -- Subsystems:
 --   Atomic:	ON
@@ -509,13 +509,13 @@ to suppress it.
 -- were installed, then make sure you have set the
 -- CFLAGS and LDFLAGS environment variables correctly.
 -- 
--- Configuring done (127.9s)
+-- Configuring done (45.9s)
 -- Generating done (0.1s)
 -- Build files have been written to: /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-shared-iphonesimulator
-[1/264] Generating include/SDL_atomic.h
-[2/264] Generating include/SDL_audio.h
-[3/264] Generating include/SDL.h
-[4/264] Generating include/SDL_assert.h
+[1/264] Generating include/SDL.h
+[2/264] Generating include/SDL_assert.h
+[3/264] Generating include/SDL_atomic.h
+[4/264] Generating include/SDL_audio.h
 [5/264] Generating include/SDL_bits.h
 [6/264] Generating include/SDL_blendmode.h
 [7/264] Generating include/SDL_clipboard.h
@@ -525,27 +525,27 @@ to suppress it.
 [11/264] Generating include/SDL_endian.h
 [12/264] Generating include/SDL_error.h
 [13/264] Generating include/SDL_events.h
-[14/264] Generating include/SDL_gamecontroller.h
-[15/264] Generating include/SDL_filesystem.h
-[16/264] Generating include/SDL_haptic.h
-[17/264] Generating include/SDL_hidapi.h
-[18/264] Generating include/SDL_hints.h
-[19/264] Generating include/SDL_joystick.h
-[20/264] Generating include/SDL_keyboard.h
-[21/264] Generating include/SDL_keycode.h
-[22/264] Generating include/SDL_gesture.h
-[23/264] Generating include/SDL_locale.h
-[24/264] Generating include/SDL_guid.h
-[25/264] Generating include/SDL_main.h
-[26/264] Generating include/SDL_loadso.h
-[27/264] Generating include/SDL_log.h
-[28/264] Generating include/SDL_messagebox.h
+[14/264] Generating include/SDL_filesystem.h
+[15/264] Generating include/SDL_gamecontroller.h
+[16/264] Generating include/SDL_gesture.h
+[17/264] Generating include/SDL_guid.h
+[18/264] Generating include/SDL_haptic.h
+[19/264] Generating include/SDL_hidapi.h
+[20/264] Generating include/SDL_hints.h
+[21/264] Generating include/SDL_keyboard.h
+[22/264] Generating include/SDL_joystick.h
+[23/264] Generating include/SDL_keycode.h
+[24/264] Generating include/SDL_loadso.h
+[25/264] Generating include/SDL_locale.h
+[26/264] Generating include/SDL_log.h
+[27/264] Generating include/SDL_main.h
+[28/264] Generating include/SDL_misc.h
 [29/264] Generating include/SDL_metal.h
-[30/264] Generating include/SDL_misc.h
-[31/264] Generating include/SDL_mouse.h
-[32/264] Generating include/SDL_name.h
-[33/264] Generating include/SDL_opengl.h
-[34/264] Generating include/SDL_mutex.h
+[30/264] Generating include/SDL_mouse.h
+[31/264] Generating include/SDL_messagebox.h
+[32/264] Generating include/SDL_mutex.h
+[33/264] Generating include/SDL_name.h
+[34/264] Generating include/SDL_opengl.h
 [35/264] Generating include/SDL_opengl_glext.h
 [36/264] Generating include/SDL_opengles.h
 [37/264] Generating include/SDL_opengles2.h
@@ -560,27 +560,27 @@ to suppress it.
 [46/264] Generating include/SDL_rect.h
 [47/264] Generating include/SDL_render.h
 [48/264] Generating include/SDL_rwops.h
-[49/264] Generating include/SDL_sensor.h
-[50/264] Generating include/SDL_shape.h
-[51/264] Generating include/SDL_stdinc.h
-[52/264] Generating include/SDL_surface.h
-[53/264] Generating include/SDL_scancode.h
+[49/264] Generating include/SDL_scancode.h
+[50/264] Generating include/SDL_sensor.h
+[51/264] Generating include/SDL_shape.h
+[52/264] Generating include/SDL_stdinc.h
+[53/264] Generating include/SDL_surface.h
 [54/264] Generating include/SDL_system.h
 [55/264] Generating include/SDL_syswm.h
 [56/264] Generating include/SDL_test.h
-[57/264] Generating include/SDL_test_common.h
-[58/264] Generating include/SDL_test_assert.h
-[59/264] Generating include/SDL_test_crc32.h
-[60/264] Generating include/SDL_test_font.h
-[61/264] Generating include/SDL_test_fuzzer.h
-[62/264] Generating include/SDL_test_harness.h
-[63/264] Generating include/SDL_test_compare.h
+[57/264] Generating include/SDL_test_assert.h
+[58/264] Generating include/SDL_test_common.h
+[59/264] Generating include/SDL_test_compare.h
+[60/264] Generating include/SDL_test_crc32.h
+[61/264] Generating include/SDL_test_font.h
+[62/264] Generating include/SDL_test_fuzzer.h
+[63/264] Generating include/SDL_test_harness.h
 [64/264] Generating include/SDL_test_images.h
 [65/264] Generating include/SDL_test_log.h
 [66/264] Generating include/SDL_test_md5.h
 [67/264] Generating include/SDL_test_memory.h
-[68/264] Generating include/SDL_thread.h
-[69/264] Generating include/SDL_test_random.h
+[68/264] Generating include/SDL_test_random.h
+[69/264] Generating include/SDL_thread.h
 [70/264] Generating include/SDL_timer.h
 [71/264] Generating include/SDL_touch.h
 [72/264] Generating include/SDL_types.h
@@ -590,80 +590,76 @@ to suppress it.
 [76/264] Generating include/begin_code.h
 [77/264] Generating include/close_code.h
 [78/264] Building C object CMakeFiles/SDL2.dir/src/SDL_error.c.o
-[79/264] Building C object CMakeFiles/SDL2.dir/src/SDL_guid.c.o
-[80/264] Building C object CMakeFiles/SDL2.dir/src/SDL_hints.c.o
+[79/264] Building C object CMakeFiles/SDL2.dir/src/SDL_hints.c.o
+[80/264] Building C object CMakeFiles/SDL2.dir/src/SDL_guid.c.o
 [81/264] Building C object CMakeFiles/SDL2.dir/src/SDL_utils.c.o
 [82/264] Building C object CMakeFiles/SDL2.dir/src/SDL_log.c.o
 [83/264] Building C object CMakeFiles/SDL2.dir/src/atomic/SDL_atomic.c.o
 [84/264] Building C object CMakeFiles/SDL2.dir/src/atomic/SDL_spinlock.c.o
-[85/264] Building C object CMakeFiles/SDL2.dir/src/SDL.c.o
-[86/264] Building C object CMakeFiles/SDL2.dir/src/SDL_dataqueue.c.o
-[87/264] Building C object CMakeFiles/SDL2.dir/src/SDL_assert.c.o
-[88/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiodev.c.o
-[89/264] Building C object CMakeFiles/SDL2.dir/src/SDL_list.c.o
+[85/264] Building C object CMakeFiles/SDL2.dir/src/SDL_dataqueue.c.o
+[86/264] Building C object CMakeFiles/SDL2.dir/src/SDL.c.o
+[87/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiodev.c.o
+[88/264] Building C object CMakeFiles/SDL2.dir/src/SDL_list.c.o
+[89/264] Building C object CMakeFiles/SDL2.dir/src/SDL_assert.c.o
 [90/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_wave.c.o
 [91/264] Building C object CMakeFiles/SDL2.dir/src/dynapi/SDL_dynapi.c.o
 [92/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_clipboardevents.c.o
 [93/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audio.c.o
-[94/264] Building C object CMakeFiles/SDL2.dir/src/cpuinfo/SDL_cpuinfo.c.o
-[95/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_dropevents.c.o
+[94/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_mixer.c.o
+[95/264] Building C object CMakeFiles/SDL2.dir/src/cpuinfo/SDL_cpuinfo.c.o
 [96/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_displayevents.c.o
-[97/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_mixer.c.o
-[98/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiotypecvt.c.o
-[99/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_keysym_to_scancode.c.o
-[100/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiocvt.c.o
-[101/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_keyboard.c.o
-[102/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_quit.c.o
+[97/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_dropevents.c.o
+[98/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_keysym_to_scancode.c.o
+[99/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiotypecvt.c.o
+[100/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_keyboard.c.o
+[101/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_quit.c.o
+[102/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_gesture.c.o
 [103/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_scancode_tables.c.o
-[104/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_gesture.c.o
+[104/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_windowevents.c.o
 [105/264] Building C object CMakeFiles/SDL2.dir/src/events/imKStoUCS.c.o
-[106/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_windowevents.c.o
-[107/264] Building C object CMakeFiles/SDL2.dir/src/file/SDL_rwops.c.o
+[106/264] Building C object CMakeFiles/SDL2.dir/src/file/SDL_rwops.c.o
+[107/264] Building C object CMakeFiles/SDL2.dir/src/haptic/SDL_haptic.c.o
 [108/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_touch.c.o
-[109/264] Building C object CMakeFiles/SDL2.dir/src/hidapi/SDL_hidapi.c.o
-[110/264] Building C object CMakeFiles/SDL2.dir/src/haptic/SDL_haptic.c.o
-[111/264] Building C object CMakeFiles/SDL2.dir/src/joystick/controller_type.c.o
-[112/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_atan2.c.o
-[113/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_mouse.c.o
-[114/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_exp.c.o
-[115/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_fmod.c.o
-[116/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_log.c.o
-[117/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_log10.c.o
-[118/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_events.c.o
-[119/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_rem_pio2.c.o
-[120/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_pow.c.o
-[121/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_sqrt.c.o
-[122/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_cos.c.o
-[123/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_sin.c.o
-[124/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_tan.c.o
-[125/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_atan.c.o
-[126/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_copysign.c.o
-[127/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_fabs.c.o
-[128/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_cos.c.o
-[129/264] Building C object CMakeFiles/SDL2.dir/src/joystick/SDL_gamecontroller.c.o
-[130/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_floor.c.o
-[131/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_rem_pio2.c.o
-[132/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_scalbn.c.o
-[133/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_sin.c.o
-[134/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_tan.c.o
-[135/264] Building C object CMakeFiles/SDL2.dir/src/power/SDL_power.c.o
-[136/264] Building C object CMakeFiles/SDL2.dir/src/render/SDL_d3dmath.c.o
-[137/264] Building C object CMakeFiles/SDL2.dir/src/locale/SDL_locale.c.o
-[138/264] Building C object CMakeFiles/SDL2.dir/src/misc/SDL_url.c.o
-[139/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d/SDL_render_d3d.c.o
-[140/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d11/SDL_render_d3d11.c.o
-[141/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d/SDL_shaders_d3d.c.o
-[142/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d11/SDL_shaders_d3d11.c.o
+[109/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_mouse.c.o
+[110/264] Building C object CMakeFiles/SDL2.dir/src/hidapi/SDL_hidapi.c.o
+[111/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_atan2.c.o
+[112/264] Building C object CMakeFiles/SDL2.dir/src/joystick/controller_type.c.o
+[113/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_exp.c.o
+[114/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_fmod.c.o
+[115/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_log.c.o
+[116/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_log10.c.o
+[117/264] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiocvt.c.o
+[118/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_rem_pio2.c.o
+[119/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_pow.c.o
+[120/264] Building C object CMakeFiles/SDL2.dir/src/libm/e_sqrt.c.o
+[121/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_cos.c.o
+[122/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_sin.c.o
+[123/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_tan.c.o
+[124/264] Building C object CMakeFiles/SDL2.dir/src/libm/k_rem_pio2.c.o
+[125/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_copysign.c.o
+[126/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_atan.c.o
+[127/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_cos.c.o
+[128/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_fabs.c.o
+[129/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_floor.c.o
+[130/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_scalbn.c.o
+[131/264] Building C object CMakeFiles/SDL2.dir/src/events/SDL_events.c.o
+[132/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_sin.c.o
+[133/264] Building C object CMakeFiles/SDL2.dir/src/misc/SDL_url.c.o
+[134/264] Building C object CMakeFiles/SDL2.dir/src/power/SDL_power.c.o
+[135/264] Building C object CMakeFiles/SDL2.dir/src/libm/s_tan.c.o
+[136/264] Building C object CMakeFiles/SDL2.dir/src/locale/SDL_locale.c.o
+[137/264] Building C object CMakeFiles/SDL2.dir/src/render/SDL_d3dmath.c.o
+[138/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d/SDL_render_d3d.c.o
+[139/264] Building C object CMakeFiles/SDL2.dir/src/joystick/SDL_gamecontroller.c.o
+[140/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d11/SDL_shaders_d3d11.c.o
+[141/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d11/SDL_render_d3d11.c.o
+[142/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d/SDL_shaders_d3d.c.o
 [143/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d12/SDL_shaders_d3d12.c.o
-[144/264] Building C object CMakeFiles/SDL2.dir/src/render/opengl/SDL_render_gl.c.o
-[145/264] Building C object CMakeFiles/SDL2.dir/src/render/opengl/SDL_shaders_gl.c.o
-[146/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d12/SDL_render_d3d12.c.o
+[144/264] Building C object CMakeFiles/SDL2.dir/src/render/direct3d12/SDL_render_d3d12.c.o
+[145/264] Building C object CMakeFiles/SDL2.dir/src/render/opengl/SDL_render_gl.c.o
+[146/264] Building C object CMakeFiles/SDL2.dir/src/render/opengl/SDL_shaders_gl.c.o
 [147/264] Building C object CMakeFiles/SDL2.dir/src/render/opengles2/SDL_shaders_gles2.c.o
-[148/264] Building C object CMakeFiles/SDL2.dir/src/joystick/SDL_joystick.c.o
-[149/264] Building C object CMakeFiles/SDL2.dir/src/render/ps2/SDL_render_ps2.c.o
-[150/264] Building C object CMakeFiles/SDL2.dir/src/render/psp/SDL_render_psp.c.o
-[151/264] Building C object CMakeFiles/SDL2.dir/src/render/SDL_yuv_sw.c.o
-[152/264] Building C object CMakeFiles/SDL2.dir/src/render/opengles/SDL_render_gles.c.o
+[148/264] Building C object CMakeFiles/SDL2.dir/src/render/opengles/SDL_render_gles.c.o
 In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/render/opengles/SDL_render_gles.c:178:
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/render/opengles/SDL_glesfuncs.h:22:16: warning: 'glBindTexture' is deprecated: first deprecated in iOS 12.0 - OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings) [-Wdeprecated-declarations]
    22 | SDL_PROC(void, glBindTexture, (GLenum, GLuint))
@@ -931,6 +927,10 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
   339 | GL_API GLvoid GL_APIENTRY glDeleteFramebuffersOES (GLsizei n, const GLuint* framebuffers) OPENGLES_DEPRECATED(ios(2.0, 12.0), tvos(9.0, 12.0));
       |                           ^
 38 warnings generated.
+[149/264] Building C object CMakeFiles/SDL2.dir/src/render/ps2/SDL_render_ps2.c.o
+[150/264] Building C object CMakeFiles/SDL2.dir/src/render/psp/SDL_render_psp.c.o
+[151/264] Building C object CMakeFiles/SDL2.dir/src/joystick/SDL_joystick.c.o
+[152/264] Building C object CMakeFiles/SDL2.dir/src/render/SDL_yuv_sw.c.o
 [153/264] Building C object CMakeFiles/SDL2.dir/src/render/opengles2/SDL_render_gles2.c.o
 In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/render/opengles2/SDL_render_gles2.c:268:
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/render/opengles2/SDL_gles2funcs.h:22:16: warning: 'glActiveTexture' is deprecated: first deprecated in iOS 12.0 - OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings) [-Wdeprecated-declarations]
@@ -1319,75 +1319,82 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
       |                                   ^
 55 warnings generated.
 [154/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendpoint.c.o
-[155/264] Building C object CMakeFiles/SDL2.dir/src/render/SDL_render.c.o
-[156/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_drawline.c.o
+[155/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_drawline.c.o
+[156/264] Building C object CMakeFiles/SDL2.dir/src/render/SDL_render.c.o
 [157/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendfillrect.c.o
 [158/264] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm.c.o
-[159/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_drawpoint.c.o
-[160/264] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm_memory.c.o
-[161/264] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm_tools.c.o
-[162/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_crc16.c.o
-[163/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_crc32.c.o
-[164/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_rotate.c.o
-[165/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_render_sw.c.o
-[166/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_getenv.c.o
-[167/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_iconv.c.o
+[159/264] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm_memory.c.o
+[160/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_drawpoint.c.o
+[161/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_render_sw.c.o
+[162/264] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm_tools.c.o
+[163/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_crc16.c.o
+[164/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_crc32.c.o
+[165/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_getenv.c.o
+[166/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_iconv.c.o
+[167/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_malloc.c.o
 [168/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_mslibc.c.o
 [169/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_qsort.c.o
-[170/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_malloc.c.o
-[171/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_strtokr.c.o
-[172/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_stdlib.c.o
-[173/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_string.c.o
-[174/264] Building C object CMakeFiles/SDL2.dir/src/thread/SDL_thread.c.o
+[170/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_rotate.c.o
+[171/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_stdlib.c.o
+[172/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_strtokr.c.o
+[173/264] Building C object CMakeFiles/SDL2.dir/src/thread/SDL_thread.c.o
+[174/264] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_string.c.o
 [175/264] Building C object CMakeFiles/SDL2.dir/src/sensor/SDL_sensor.c.o
-[176/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_triangle.c.o
-[177/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendline.c.o
+[176/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendline.c.o
+[177/264] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_triangle.c.o
 [178/264] Building C object CMakeFiles/SDL2.dir/src/timer/SDL_timer.c.o
 [179/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit.c.o
 [180/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_0.c.o
 [181/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_1.c.o
-[182/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_RLEaccel.c.o
-[183/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_copy.c.o
-[184/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_A.c.o
-[185/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_clipboard.c.o
+[182/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_copy.c.o
+[183/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_RLEaccel.c.o
+[184/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_clipboard.c.o
+[185/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_A.c.o
 [186/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_egl.c.o
 [187/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_slow.c.o
 [188/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_bmp.c.o
 [189/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_rect.c.o
 [190/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_fillrect.c.o
-[191/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_N.c.o
-[192/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_pixels.c.o
-[193/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_vulkan_utils.c.o
-[194/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_shape.c.o
-[195/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_stretch.c.o
+[191/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_pixels.c.o
+[192/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_N.c.o
+[193/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_stretch.c.o
+[194/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_vulkan_utils.c.o
+[195/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_shape.c.o
 [196/264] Building C object CMakeFiles/SDL2.dir/src/audio/dummy/SDL_dummyaudio.c.o
 [197/264] Building C object CMakeFiles/SDL2.dir/src/audio/disk/SDL_diskaudio.c.o
 [198/264] Building C object CMakeFiles/SDL2.dir/src/loadso/dlopen/SDL_sysloadso.c.o
-[199/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_surface.c.o
-[200/264] Building C object CMakeFiles/SDL2.dir/src/joystick/virtual/SDL_virtualjoystick.c.o
+[199/264] Building C object CMakeFiles/SDL2.dir/src/joystick/virtual/SDL_virtualjoystick.c.o
+[200/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_surface.c.o
 [201/264] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullevents.c.o
 [202/264] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullframebuffer.c.o
-[203/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_auto.c.o
-[204/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenevents.c.o
-[205/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenframebuffer.c.o
+[203/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenevents.c.o
+[204/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenframebuffer.c.o
+[205/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_auto.c.o
 [206/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenopengles.c.o
 [207/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenvideo.c.o
 [208/264] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenwindow.c.o
-[209/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_yuv.c.o
-[210/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_video.c.o
-[211/264] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullvideo.c.o
-[212/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_combined.c.o
-[213/264] Building OBJC object CMakeFiles/SDL2.dir/src/file/cocoa/SDL_rwopsbundlesupport.m.o
-[214/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_gamecube.c.o
-[215/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_luna.c.o
+[209/264] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullvideo.c.o
+[210/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_yuv.c.o
+[211/264] Building C object CMakeFiles/SDL2.dir/src/video/SDL_video.c.o
+[212/264] Building OBJC object CMakeFiles/SDL2.dir/src/file/cocoa/SDL_rwopsbundlesupport.m.o
+[213/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_combined.c.o
+[214/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_luna.c.o
+[215/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_gamecube.c.o
 [216/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_ps3.c.o
 [217/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_ps4.c.o
 [218/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_rumble.c.o
 [219/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_ps5.c.o
-[220/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_shield.c.o
-[221/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_stadia.c.o
+[220/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_stadia.c.o
+[221/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_shield.c.o
 [222/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_steam.c.o
-[223/264] Building OBJC object CMakeFiles/SDL2.dir/src/misc/ios/SDL_sysurl.m.o
+[223/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_switch.c.o
+[224/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xbox360.c.o
+[225/264] Building C object CMakeFiles/SDL2.dir/src/video/yuv2rgb/yuv_rgb.c.o
+[226/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_wii.c.o
+[227/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xbox360w.c.o
+[228/264] Building C object CMakeFiles/SDL2.dir/src/joystick/steam/SDL_steamcontroller.c.o
+[229/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xboxone.c.o
+[230/264] Building OBJC object CMakeFiles/SDL2.dir/src/misc/ios/SDL_sysurl.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/misc/ios/SDL_sysurl.m:40:47: warning: 'openURL:' is deprecated: first deprecated in iOS 10.0 [-Wdeprecated-declarations]
    40 |     return [[UIApplication sharedApplication] openURL:nsurl] ? 0 : -1;
       |                                               ^~~~~~~
@@ -1396,10 +1403,10 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
    97 | - (BOOL)openURL:(NSURL*)url API_DEPRECATED_WITH_REPLACEMENT("openURL:options:completionHandler:", ios(2.0, 10.0)) API_UNAVAILABLE(visionos, watchos);
       | ^
 1 warning generated.
-[224/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xbox360.c.o
-[225/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_switch.c.o
-[226/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_wii.c.o
-[227/264] Building OBJC object CMakeFiles/SDL2.dir/src/hidapi/ios/hid.m.o
+[231/264] Building C object CMakeFiles/SDL2.dir/src/haptic/dummy/SDL_syshaptic.c.o
+[232/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapijoystick.c.o
+[233/264] Building C object CMakeFiles/SDL2.dir/src/timer/unix/SDL_systimer.c.o
+[234/264] Building OBJC object CMakeFiles/SDL2.dir/src/hidapi/ios/hid.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/hidapi/ios/hid.m:332:18: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
   332 |                         HIDBLEDevice *steamController = [[HIDBLEDevice alloc] initWithPeripheral:peripheral];
       |                                       ^
@@ -1458,27 +1465,56 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
   981 |         int result = (int)[device_handle read_input_report:data];
       |             ^
 13 warnings generated.
-[228/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xbox360w.c.o
-[229/264] Building C object CMakeFiles/SDL2.dir/src/joystick/steam/SDL_steamcontroller.c.o
-[230/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xboxone.c.o
-[231/264] Building C object CMakeFiles/SDL2.dir/src/haptic/dummy/SDL_syshaptic.c.o
-[232/264] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapijoystick.c.o
-[233/264] Building C object CMakeFiles/SDL2.dir/src/timer/unix/SDL_systimer.c.o
-[234/264] Building C object CMakeFiles/SDL2.dir/src/video/yuv2rgb/yuv_rgb.c.o
 [235/264] Building OBJC object CMakeFiles/SDL2.dir/src/locale/macosx/SDL_syslocale.m.o
-[236/264] Building OBJC object CMakeFiles/SDL2.dir/src/audio/coreaudio/SDL_coreaudio.m.o
+[236/264] Building OBJC object CMakeFiles/SDL2.dir/src/filesystem/cocoa/SDL_sysfilesystem.m.o
+[237/264] Building OBJC object CMakeFiles/SDL2.dir/src/sensor/coremotion/SDL_coremotionsensor.m.o
+[238/264] Building OBJC object CMakeFiles/SDL2.dir/src/audio/coreaudio/SDL_coreaudio.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/audio/coreaudio/SDL_coreaudio.m:469:27: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
   469 |                 NSString *desc = err.description;
       |                           ^
 1 warning generated.
-[237/264] Building OBJC object CMakeFiles/SDL2.dir/src/filesystem/cocoa/SDL_sysfilesystem.m.o
-[238/264] Building OBJC object CMakeFiles/SDL2.dir/src/sensor/coremotion/SDL_coremotionsensor.m.o
 [239/264] Building OBJC object CMakeFiles/SDL2.dir/src/power/uikit/SDL_syspower.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/power/uikit/SDL_syspower.m:101:21: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
   101 |         const float level = uidev.batteryLevel;
       |                     ^
 1 warning generated.
-[240/264] Building OBJC object CMakeFiles/SDL2.dir/src/joystick/iphoneos/SDL_mfijoystick.m.o
+[240/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitclipboard.m.o
+[241/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitappdelegate.m.o
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:101:74: warning: 'statusBarOrientation' is deprecated: first deprecated in iOS 13.0 - Use the interfaceOrientation property of the window scene instead. [-Wdeprecated-declarations]
+  101 |     UIInterfaceOrientation curorient = [UIApplication sharedApplication].statusBarOrientation;
+      |                                                                          ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:119:55: note: 'statusBarOrientation' has been explicitly marked deprecated here
+  119 | @property(readonly, nonatomic) UIInterfaceOrientation statusBarOrientation API_UNAVAILABLE(tvos) API_DEPRECATED("Use the interfaceOrientation property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
+      |                                                       ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:158:37: warning: 'statusBarHidden' is deprecated: first deprecated in iOS 13.0 - Use the statusBarManager property of the window scene instead. [-Wdeprecated-declarations]
+  158 |     UIApplication.sharedApplication.statusBarHidden = self.prefersStatusBarHidden;
+      |                                     ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:117:62: note: 'statusBarHidden' has been explicitly marked deprecated here
+  117 | @property(readonly, nonatomic,getter=isStatusBarHidden) BOOL statusBarHidden API_UNAVAILABLE(tvos) API_DEPRECATED("Use the statusBarManager property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
+      |                                                              ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:159:37: warning: 'statusBarStyle' is deprecated: first deprecated in iOS 13.0 - Use the statusBarManager property of the window scene instead. [-Wdeprecated-declarations]
+  159 |     UIApplication.sharedApplication.statusBarStyle = self.preferredStatusBarStyle;
+      |                                     ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:115:49: note: 'statusBarStyle' has been explicitly marked deprecated here
+  115 | @property(readonly, nonatomic) UIStatusBarStyle statusBarStyle API_UNAVAILABLE(tvos) API_DEPRECATED("Use the statusBarManager property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos); // default is UIStatusBarStyleDefault
+      |                                                 ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:229:78: warning: 'statusBarOrientation' is deprecated: first deprecated in iOS 13.0 - Use the interfaceOrientation property of the window scene instead. [-Wdeprecated-declarations]
+  229 |         UIInterfaceOrientation curorient = [UIApplication sharedApplication].statusBarOrientation;
+      |                                                                              ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:119:55: note: 'statusBarOrientation' has been explicitly marked deprecated here
+  119 | @property(readonly, nonatomic) UIInterfaceOrientation statusBarOrientation API_UNAVAILABLE(tvos) API_DEPRECATED("Use the interfaceOrientation property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
+      |                                                       ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:259:44: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+  259 |                 UIInterfaceOrientationMask orientmask = UIInterfaceOrientationMaskPortrait | UIInterfaceOrientationMaskPortraitUpsideDown;
+      |                                            ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:205:15: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+  205 |     NSString *screenname = nibNameOrNil;
+      |               ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:370:20: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+  370 |     UIWindowScene *windowScene = (UIWindowScene *)scene;
+      |                    ^
+7 warnings generated.
+[242/264] Building OBJC object CMakeFiles/SDL2.dir/src/joystick/iphoneos/SDL_mfijoystick.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/joystick/iphoneos/SDL_mfijoystick.m:415:27: warning: 'gamepad' is deprecated: first deprecated in iOS 10.0 [-Wdeprecated-declarations]
   415 |     } else if (controller.gamepad) {
       |                           ^~~~~~~
@@ -1540,42 +1576,6 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
   228 | @property (nonatomic, strong, readonly, nullable) GCGamepad *gamepad API_DEPRECATED_WITH_REPLACEMENT("extendedGamepad", macos(10.9, 10.12), ios(7.0, 10.0), tvos(7.0, 10.0));
       |                                                              ^
 9 warnings generated.
-[241/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitappdelegate.m.o
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:101:74: warning: 'statusBarOrientation' is deprecated: first deprecated in iOS 13.0 - Use the interfaceOrientation property of the window scene instead. [-Wdeprecated-declarations]
-  101 |     UIInterfaceOrientation curorient = [UIApplication sharedApplication].statusBarOrientation;
-      |                                                                          ^
-/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:119:55: note: 'statusBarOrientation' has been explicitly marked deprecated here
-  119 | @property(readonly, nonatomic) UIInterfaceOrientation statusBarOrientation API_UNAVAILABLE(tvos) API_DEPRECATED("Use the interfaceOrientation property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
-      |                                                       ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:158:37: warning: 'statusBarHidden' is deprecated: first deprecated in iOS 13.0 - Use the statusBarManager property of the window scene instead. [-Wdeprecated-declarations]
-  158 |     UIApplication.sharedApplication.statusBarHidden = self.prefersStatusBarHidden;
-      |                                     ^
-/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:117:62: note: 'statusBarHidden' has been explicitly marked deprecated here
-  117 | @property(readonly, nonatomic,getter=isStatusBarHidden) BOOL statusBarHidden API_UNAVAILABLE(tvos) API_DEPRECATED("Use the statusBarManager property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
-      |                                                              ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:159:37: warning: 'statusBarStyle' is deprecated: first deprecated in iOS 13.0 - Use the statusBarManager property of the window scene instead. [-Wdeprecated-declarations]
-  159 |     UIApplication.sharedApplication.statusBarStyle = self.preferredStatusBarStyle;
-      |                                     ^
-/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:115:49: note: 'statusBarStyle' has been explicitly marked deprecated here
-  115 | @property(readonly, nonatomic) UIStatusBarStyle statusBarStyle API_UNAVAILABLE(tvos) API_DEPRECATED("Use the statusBarManager property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos); // default is UIStatusBarStyleDefault
-      |                                                 ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:229:78: warning: 'statusBarOrientation' is deprecated: first deprecated in iOS 13.0 - Use the interfaceOrientation property of the window scene instead. [-Wdeprecated-declarations]
-  229 |         UIInterfaceOrientation curorient = [UIApplication sharedApplication].statusBarOrientation;
-      |                                                                              ^
-/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:119:55: note: 'statusBarOrientation' has been explicitly marked deprecated here
-  119 | @property(readonly, nonatomic) UIInterfaceOrientation statusBarOrientation API_UNAVAILABLE(tvos) API_DEPRECATED("Use the interfaceOrientation property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
-      |                                                       ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:259:44: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
-  259 |                 UIInterfaceOrientationMask orientmask = UIInterfaceOrientationMaskPortrait | UIInterfaceOrientationMaskPortraitUpsideDown;
-      |                                            ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:205:15: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
-  205 |     NSString *screenname = nibNameOrNil;
-      |               ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitappdelegate.m:370:20: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
-  370 |     UIWindowScene *windowScene = (UIWindowScene *)scene;
-      |                    ^
-7 warnings generated.
-[242/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitclipboard.m.o
 [243/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitevents.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitevents.m:63:112: warning: 'UIApplicationDidChangeStatusBarOrientationNotification' is deprecated: first deprecated in iOS 13.0 - Use viewWillTransitionToSize:withTransitionCoordinator: instead. [-Wdeprecated-declarations]
    63 |         [notificationCenter addObserver:self selector:@selector(applicationDidChangeStatusBarOrientation) name:UIApplicationDidChangeStatusBarOrientationNotification object:nil];
@@ -2167,23 +2167,8 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
       |                     ^
 3 warnings generated.
 [250/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_systhread.c.o
-[251/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_sysmutex.c.o
-[252/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_syscond.c.o
-[253/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitvideo.m.o
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitvideo.m:228:71: warning: 'statusBarOrientation' is deprecated: first deprecated in iOS 13.0 - Use the interfaceOrientation property of the window scene instead. [-Wdeprecated-declarations]
-  228 |     UIInterfaceOrientation orient = [UIApplication sharedApplication].statusBarOrientation;
-      |                                                                       ^
-/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:119:55: note: 'statusBarOrientation' has been explicitly marked deprecated here
-  119 | @property(readonly, nonatomic) UIInterfaceOrientation statusBarOrientation API_UNAVAILABLE(tvos) API_DEPRECATED("Use the interfaceOrientation property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
-      |                                                       ^
-/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitvideo.m:228:28: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
-  228 |     UIInterfaceOrientation orient = [UIApplication sharedApplication].statusBarOrientation;
-      |                            ^
-2 warnings generated.
-[254/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_systls.c.o
-[255/264] Building C object CMakeFiles/SDL2main.dir/src/main/uikit/SDL_uikit_main.c.o
-[256/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_syssem.c.o
-[257/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitviewcontroller.m.o
+[251/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitvulkan.m.o
+[252/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitviewcontroller.m.o
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitviewcontroller.m:151:21: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
   151 |     SDL_WindowData *data = (__bridge SDL_WindowData *) window->driverdata;
       |                     ^
@@ -2194,9 +2179,23 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
   499 |     SDL_WindowData *data = (__bridge SDL_WindowData *)window->driverdata;
       |                     ^
 3 warnings generated.
-[258/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitvulkan.m.o
-[259/264] Building OBJC object CMakeFiles/SDL2.dir/src/render/metal/SDL_render_metal.m.o
-[260/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitwindow.m.o
+[253/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_sysmutex.c.o
+[254/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_syscond.c.o
+[255/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_systls.c.o
+[256/264] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_syssem.c.o
+[257/264] Building C object CMakeFiles/SDL2main.dir/src/main/uikit/SDL_uikit_main.c.o
+[258/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitvideo.m.o
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitvideo.m:228:71: warning: 'statusBarOrientation' is deprecated: first deprecated in iOS 13.0 - Use the interfaceOrientation property of the window scene instead. [-Wdeprecated-declarations]
+  228 |     UIInterfaceOrientation orient = [UIApplication sharedApplication].statusBarOrientation;
+      |                                                                       ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:119:55: note: 'statusBarOrientation' has been explicitly marked deprecated here
+  119 | @property(readonly, nonatomic) UIInterfaceOrientation statusBarOrientation API_UNAVAILABLE(tvos) API_DEPRECATED("Use the interfaceOrientation property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
+      |                                                       ^
+/Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitvideo.m:228:28: warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+  228 |     UIInterfaceOrientation orient = [UIApplication sharedApplication].statusBarOrientation;
+      |                            ^
+2 warnings generated.
+[259/264] Building OBJC object CMakeFiles/SDL2.dir/src/video/uikit/SDL_uikitwindow.m.o
 In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitwindow.m:41:
 /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/sdl-ios-src/src/video/uikit/SDL_uikitopenglview.h:44:32: warning: 'EAGLContext' is deprecated: first deprecated in iOS 12.0 - OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings) [-Wdeprecated-declarations]
    44 |                       context:(EAGLContext *)glcontext;
@@ -2255,6 +2254,7 @@ In file included from /Users/runner/work/HyperHLE-Reborn/HyperHLE-Reborn/build/s
   117 | @property(readonly, nonatomic,getter=isStatusBarHidden) BOOL statusBarHidden API_UNAVAILABLE(tvos) API_DEPRECATED("Use the statusBarManager property of the window scene instead.", ios(2.0, 13.0)) API_UNAVAILABLE(visionos);
       |                                                              ^
 11 warnings generated.
+[260/264] Building OBJC object CMakeFiles/SDL2.dir/src/render/metal/SDL_render_metal.m.o
 [261/264] Linking C shared library libSDL2-2.0.0.dylib
 [262/264] Creating library symlink libSDL2-2.0.dylib
 [263/264] Linking C static library libSDL2main.a

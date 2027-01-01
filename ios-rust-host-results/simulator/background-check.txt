@@ -1,3 +1,3 @@
-pid=43104
+pid=97481
 picker_opens=2
 auto_launches=1

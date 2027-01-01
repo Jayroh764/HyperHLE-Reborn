@@ -2,7 +2,7 @@
 com.apple.CoreSimulator.SimRuntime.iOS-26-5 CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2
 
 ### launch
-com.klugklug.hyperhle: 41034
+com.klugklug.hyperhle: 95783
 
 ### build version
 build/rust-host-iphonesimulator/HyperHLE.app/HyperHLE:
@@ -41,16 +41,16 @@ build/rust-host-iphonesimulator/HyperHLE.app/HyperHLE:
 ### picker error
 
 ### HyperHLE log (first 160 lines)
-HyperHLE UNOFFICIAL v2.0.0 (55483ef-dirty)
-Built from branch "ios-rust-host" of "Jayroh764/HyperHLE-Reborn" by GitHub Actions workflow run https://github.com/Jayroh764/HyperHLE-Reborn/actions/runs/53198408425.
+HyperHLE UNOFFICIAL v2.0.0 (24ba1f3-dirty)
+Built from branch "ios-rust-host" of "Jayroh764/HyperHLE-Reborn" by GitHub Actions workflow run https://github.com/Jayroh764/HyperHLE-Reborn/actions/runs/53211513620.
 
-HyperHLE: Base path for HyperHLE files: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents
+HyperHLE: Base path for HyperHLE files: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents
 HyperHLE::paths: Created default wallpaper
-HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps
-HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_sqlite
-HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps/README.txt
-HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_options.txt
-HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/OPTIONS_HELP.txt
+HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents/HyperHLE_apps
+HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents/HyperHLE_sqlite
+HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents/HyperHLE_apps/README.txt
+HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents/HyperHLE_options.txt
+HyperHLE::paths: Created: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents/OPTIONS_HELP.txt
 No app specified, opening app picker. Use the --help flag to see command-line usage.
 HyperHLE::gles: Creating an OpenGL ES 1.1 context:
 HyperHLE::gles: Trying: Native OpenGL ES 1.1
@@ -66,176 +66,176 @@ HyperHLE::window: New controller connected: Gamepad. Left stick = device tilt. R
 16:HyperHLE::window: Driver info: OpenGL ES-CM 1.1 APPLE-23.1.1 / Apple Inc. / Apple Software Renderer
 
 ### background check
-pid=43104
+pid=97481
 picker_opens=2
 auto_launches=1
 
 ### background log interesting lines
 6:No app specified, opening app picker. Use the --help flag to see command-line usage.
-7:Auto-launching: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/56943BDC-69E4-4EF6-B7B5-8536A17CF083/Documents/HyperHLE_apps/game.ipa
+7:Auto-launching: /Users/runner/Library/Developer/CoreSimulator/Devices/CDAFAD62-9CA9-4E8B-ADA6-D281F7D0C3B2/data/Containers/Data/Application/1095E882-814D-42C1-AEA4-13429AD8FB59/Documents/HyperHLE_apps/game.ipa
 31:HyperHLE::mach_o: Warning: unexpected initial thread state in "GHAspen": Arm { __r: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], __sp: 788529152, __lr: 0, __pc: 719088, __cpsr: 0 }; falling back to extracted PC if present.
 60:HyperHLE::mem: Warning: 11 MiB requested by guest code returning to 0x0003ebe8; the guest heap now holds 16 MiB
 61:App returned from the background; saving app state before reopening the app picker.
 67:No app specified, opening app picker. Use the --help flag to see command-line usage.
 
 ### simulator log, errors
-3:2027-01-01 22:16:42.466 Df HyperHLE[41034:50fd5] [com.apple.xpc:connection] [0x106404690] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
-4:2027-01-01 22:16:42.490 A  HyperHLE[41034:50fd5] (CoreFoundation) Loading Preferences From User Session CFPrefsD
-5:2027-01-01 22:16:42.491 Df HyperHLE[41034:50fd7] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
-6:2027-01-01 22:16:42.491 Df HyperHLE[41034:50fd4] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
-7:2027-01-01 22:16:42.492 Df HyperHLE[41034:50fd4] [com.apple.UIKit:BackgroundTask] Creating new background assertion
-8:2027-01-01 22:16:42.492 Df HyperHLE[41034:50fd4] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000210e9e0>
-9:2027-01-01 22:16:42.492 Df HyperHLE[41034:50fd4] [com.apple.runningboard:connection] Initializing connection
-10:2027-01-01 22:16:42.493 Df HyperHLE[41034:50fd7] [com.apple.xpc:connection] [0x1064053a0] activating connection: mach=false listener=false peer=false name=(anonymous)
-11:2027-01-01 22:16:42.494 Df HyperHLE[41034:50fd4] [com.apple.runningboard:process] Removing all cached process handles
-12:2027-01-01 22:16:42.495 Df HyperHLE[41034:50fd6] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
-13:2027-01-01 22:16:42.496 Df HyperHLE[41034:50fd4] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
-14:2027-01-01 22:16:42.497 Df HyperHLE[41034:50fd4] [com.apple.xpc:connection] [0x106605fa0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
-15:2027-01-01 22:16:42.503 Df HyperHLE[41034:50fad] (libMobileGestalt.dylib) No persisted cache on this platform.
-16:2027-01-01 22:16:42.515 A  HyperHLE[41034:50fda] (RunningBoardServices) didChangeInheritances
-17:2027-01-01 22:16:42.516 Df HyperHLE[41034:50fd6] [com.apple.runningboard:connection] Handshake succeeded
-18:2027-01-01 22:16:42.516 Df HyperHLE[41034:50fd6] [com.apple.runningboard:connection] Identity resolved as app<com.klugklug.hyperhle((null))>
-19:2027-01-01 22:16:42.519 Df HyperHLE[41034:50fd4] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210e9e0>
-20:2027-01-01 22:16:42.519 Df HyperHLE[41034:50fd4] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170e0c0>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 5229 (elapsed = 0).
-21:2027-01-01 22:16:42.520 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
-22:2027-01-01 22:16:42.522 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
-23:2027-01-01 22:16:42.524 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
-24:2027-01-01 22:16:42.525 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
-25:2027-01-01 22:16:42.526 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
-26:2027-01-01 22:16:42.529 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
-27:2027-01-01 22:16:42.531 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
-28:2027-01-01 22:16:42.533 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
-29:2027-01-01 22:16:42.536 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
-30:2027-01-01 22:16:42.537 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
-31:2027-01-01 22:16:42.537 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
-32:2027-01-01 22:16:42.538 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
-33:2027-01-01 22:16:42.538 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
-34:2027-01-01 22:16:42.539 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
-35:2027-01-01 22:16:42.540 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
-36:2027-01-01 22:16:42.542 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
-37:2027-01-01 22:16:42.543 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
-38:2027-01-01 22:16:42.545 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
-39:2027-01-01 22:16:42.546 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
-40:2027-01-01 22:16:42.547 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
-41:2027-01-01 22:16:42.549 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
-42:2027-01-01 22:16:42.550 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
-43:2027-01-01 22:16:42.551 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
-44:2027-01-01 22:16:42.552 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
-45:2027-01-01 22:16:42.569 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
-46:2027-01-01 22:16:42.578 Df HyperHLE[41034:50fad] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
-47:2027-01-01 22:16:42.579 Df HyperHLE[41034:50fad] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
-48:2027-01-01 22:16:42.583 Df HyperHLE[41034:50fad] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
-49:2027-01-01 22:16:42.588 Df HyperHLE[41034:50fad] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x600000214360; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
-50:2027-01-01 22:16:42.589 Df HyperHLE[41034:50fad] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003004090 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
-51:2027-01-01 22:16:42.607 Df HyperHLE[41034:50fad] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003004090 com.apple.frontboard.systemappservices> sent handshake
-52:2027-01-01 22:16:42.611 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
-53:2027-01-01 22:16:42.617 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
-54:2027-01-01 22:16:42.642 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
-55:2027-01-01 22:16:42.643 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
-56:2027-01-01 22:16:42.643 Df HyperHLE[41034:50fad] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000214f20>
-57:2027-01-01 22:16:42.643 Df HyperHLE[41034:50fd4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
-58:2027-01-01 22:16:42.784 Df HyperHLE[41034:50fad] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x106604700> for initial
-59:2027-01-01 22:16:42.786 Df HyperHLE[41034:50fad] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x106604700> for CADisplay KVO
-60:2027-01-01 22:16:42.792 Df HyperHLE[41034:50fad] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
-61:2027-01-01 22:16:42.793 Df HyperHLE[41034:50fad] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
-62:2027-01-01 22:16:42.809 Df HyperHLE[41034:50fad] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
-63:2027-01-01 22:16:42.810 Df HyperHLE[41034:50fad] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
-64:2027-01-01 22:16:42.811 Df HyperHLE[41034:50fad] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
-65:2027-01-01 22:16:42.811 Df HyperHLE[41034:50fad] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
-66:2027-01-01 22:16:42.815 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
-67:2027-01-01 22:16:42.818 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
-68:2027-01-01 22:16:42.821 Df HyperHLE[41034:50fad] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
-69:2027-01-01 22:16:42.822 Df HyperHLE[41034:50fad] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
-70:2027-01-01 22:16:42.822 Df HyperHLE[41034:50fad] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
-71:2027-01-01 22:16:42.830 Df HyperHLE[41034:50fad] [com.apple.app_launch_measurement:ApplicationLaunch] alm_acquire_pageins_recording_assertion: acquired pageins recording assertion!
-72:2027-01-01 22:16:42.834 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x7ff84085a070>
-73:2027-01-01 22:16:42.834 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x60000210e9e0>
-74:2027-01-01 22:16:42.834 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210e9e0>
-75:2027-01-01 22:16:42.834 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001716d80>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 5229 (elapsed = 0).
-76:2027-01-01 22:16:42.836 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
-77:2027-01-01 22:16:42.838 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-78:2027-01-01 22:16:42.840 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-79:2027-01-01 22:16:42.840 Df HyperHLE[41034:50fad] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002908e00>; with scene: <UIWindowScene: 0x10640aa30>
-80:2027-01-01 22:16:42.841 Df HyperHLE[41034:50fad] [com.apple.BacklightServices:scenes] 0x600000c12250 setDelegate:<0x600000c15890 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.klugklug.hyperhle-default
-81:2027-01-01 22:16:42.842 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-82:2027-01-01 22:16:42.843 Df HyperHLE[41034:50fad] [com.apple.UIKit:EventDeferring] [0x600002907330] Initialized with scene: <UIWindowScene: 0x10640aa30>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002160a0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
-83:2027-01-01 22:16:42.844 Df HyperHLE[41034:50fad] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
-84:2027-01-01 22:16:42.844 Df HyperHLE[41034:50fad] [com.apple.xpc:connection] [0x10610ee40] activating connection: mach=false listener=false peer=false name=(anonymous)
-85:2027-01-01 22:16:42.851 Df HyperHLE[41034:50fad] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002601740; process scope; status: target> was:none
-86:2027-01-01 22:16:42.852 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
-87:2027-01-01 22:16:42.853 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10640aa30; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
-88:2027-01-01 22:16:42.853 Df HyperHLE[41034:50fad] [com.apple.UIKit:EventDeferring] [0x600002907330] Scene target of event deferring environments did update: scene: 0x10640aa30; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
-89:2027-01-01 22:16:42.854 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10640aa30; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
-90:2027-01-01 22:16:42.854 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c09b30: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
-91:2027-01-01 22:16:42.855 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
-92:2027-01-01 22:16:42.855 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10640aa30; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x10640aa30: Window scene became target of keyboard environment
-93:2027-01-01 22:16:42.857 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-94:2027-01-01 22:16:42.859 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-95:2027-01-01 22:16:42.866 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-96:2027-01-01 22:16:42.871 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-97:2027-01-01 22:16:42.872 Df HyperHLE[41034:50fad] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: 9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2
-98:2027-01-01 22:16:42.873 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
-99:2027-01-01 22:16:42.874 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
-100:2027-01-01 22:16:42.875 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
-101:2027-01-01 22:16:42.875 Df HyperHLE[41034:50fad] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
-102:2027-01-01 22:16:42.878 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-103:2027-01-01 22:16:42.886 Df HyperHLE[41034:50fad] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [67408650-C2CF-4177-A2CE-08E9ED1EB336] (reporting strategy default)>
-104:2027-01-01 22:16:42.886 Df HyperHLE[41034:50fad] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [41CDB0D4-5CAF-4E9E-AB22-C393BE08427A] (reporting strategy default)>
-105:2027-01-01 22:16:42.886 Df HyperHLE[41034:50fad] [com.apple.network:activity] Set activity <nw_activity 50:1 [67408650-C2CF-4177-A2CE-08E9ED1EB336] (reporting strategy default)> as the global parent
-106:2027-01-01 22:16:42.886 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
-107:2027-01-01 22:16:42.886 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170e0c0>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 5229 (elapsed = 0), _expireHandler: (null)
-108:2027-01-01 22:16:42.887 Df HyperHLE[41034:50fad] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210e9e0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170e0c0>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 5229 (elapsed = 0))
-109:2027-01-01 22:16:42.888 Df HyperHLE[41034:50fad] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: 9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2
-110:2027-01-01 22:16:42.890 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-111:2027-01-01 22:16:42.891 Df HyperHLE[41034:50fad] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2)
-112:2027-01-01 22:16:42.892 Df HyperHLE[41034:50fad] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: 9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2
-113:2027-01-01 22:16:42.892 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
-114:2027-01-01 22:16:42.893 Df HyperHLE[41034:50fad] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
-115:2027-01-01 22:16:42.893 Df HyperHLE[41034:50fad] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
-116:2027-01-01 22:16:42.910 Df HyperHLE[41034:50fd6] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
-117:2027-01-01 22:16:42.910 Df HyperHLE[41034:50fda] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
-118:2027-01-01 22:16:42.910 Df HyperHLE[41034:50fd9] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
-119:2027-01-01 22:16:42.910 Df HyperHLE[41034:50fd6] [com.apple.xpc:session] [0x60000210d680] Session created.
-120:2027-01-01 22:16:42.911 E  HyperHLE[41034:50fd9] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-121:2027-01-01 22:16:42.911 Df HyperHLE[41034:50fd6] [com.apple.xpc:session] [0x60000210d680] Session created from connection [0x106605490]
-122:2027-01-01 22:16:42.912 Df HyperHLE[41034:50fd6] [com.apple.xpc:connection] [0x106605490] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
-123:2027-01-01 22:16:42.914 Df HyperHLE[41034:50fd6] [com.apple.xpc:session] [0x60000210d680] Session activated
-124:2027-01-01 22:16:42.945 A  HyperHLE[41034:50fd6] (RunningBoardServices) didChangeInheritances
-125:2027-01-01 22:16:42.968 A  HyperHLE[41034:50fd9] (RunningBoardServices) didChangeInheritances
-126:2027-01-01 22:16:42.989 A  HyperHLE[41034:50fd6] (RunningBoardServices) didChangeInheritances
-127:2027-01-01 22:16:43.363 Df HyperHLE[41034:50fd6] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
-128:2027-01-01 22:16:43.363 Df HyperHLE[41034:50fd6] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x600001716d80>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 5229 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x7ff84085a070>
-129:2027-01-01 22:16:43.363 Df HyperHLE[41034:50fd6] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210e9e0> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x600001716d80>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 5229 (elapsed = 1))
-130:2027-01-01 22:16:43.363 Df HyperHLE[41034:50fd6] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000210e9e0> for task identifier: 2
-131:2027-01-01 22:16:43.907 A  HyperHLE[41034:50fd6] (RunningBoardServices) didChangeInheritances
-132:2027-01-01 22:16:44.105 Df HyperHLE[41034:50fad] [com.apple.gamecontroller:Session] Creating the shared game controller session...
-133:2027-01-01 22:16:44.127 Df HyperHLE[41034:50fad] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002610840; process scope; status: target> was:none
-134:2027-01-01 22:16:44.127 A  HyperHLE[41034:50fad] (GameController) [GCDeviceSession] Activate
-135:2027-01-01 22:16:44.233 Df HyperHLE[41034:50fd9] [com.apple.xpc:connection] [0x106406630] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
-136:2027-01-01 22:16:44.424 Df HyperHLE[41034:50fad] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
-137:2027-01-01 22:16:44.424 Df HyperHLE[41034:50fad] [com.apple.xpc:connection] [0x10640a6c0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
-138:2027-01-01 22:16:44.432 Df HyperHLE[41034:50fad] [com.apple.runningboard:process] Hit the server for a process handle 12f024900000a04a that resolved to: [app<com.klugklug.hyperhle((null))>:41034]
-139:2027-01-01 22:16:44.440 Df HyperHLE[41034:50fad] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10640aa30> (9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2) Scene updated orientation preferences: none -> ( Pu )
-140:2027-01-01 22:16:44.465 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
-141:2027-01-01 22:16:44.465 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10640aa30: Window became key in scene: SDL_uikitwindow: 0x106409520; contextId: 0x8590863A: reason: UIWindowScene: 0x10640aa30: Window requested to become key in scene: 0x106409520
-142:2027-01-01 22:16:44.465 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10640aa30; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x106409520; reason: UIWindowScene: 0x10640aa30: Window requested to become key in scene: 0x106409520
-143:2027-01-01 22:16:44.465 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Window did become application key: SDL_uikitwindow: 0x106409520; contextId: 0x8590863A; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
-144:2027-01-01 22:16:44.466 Df HyperHLE[41034:50fad] [com.apple.UIKit:EventDeferring] [0x600002907330] Begin local event deferring requested for token: 0x600002603720; environments: 1; reason: UIWindowScene: 0x10640aa30: Begin event deferring in keyboardFocus for window: 0x106409520
-145:2027-01-01 22:16:44.469 Df HyperHLE[41034:50fd5] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
-146:2027-01-01 22:16:44.474 Df HyperHLE[41034:50fd5] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002601740; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default; status: ancestor> was:target
-147:2027-01-01 22:16:44.521 E  HyperHLE[41034:50ffa] [com.apple.locationd.Core:Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no s
-148:2027-01-01 22:16:44.524 A  HyperHLE[41034:50ffa] (CoreFoundation) Loading Preferences From User Session CFPrefsD
-149:2027-01-01 22:16:49.778 Df HyperHLE[41034:50fad] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
-150:2027-01-01 22:16:49.831 Df HyperHLE[41034:50fad] [com.apple.xpc:connection] [0x10641f070] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
-151:2027-01-01 22:16:49.894 Df HyperHLE[41034:50fad] [com.apple.KeyboardArbiter:Client] startConnection
-152:2027-01-01 22:16:49.895 Df HyperHLE[41034:50fad] [com.apple.xpc:connection] [0x10610e0e0] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
-153:2027-01-01 22:16:49.916 Df HyperHLE[41034:50fad] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: 9C49FF18-94E2-4A8A-AE26-5FE0F03CC2B2
-154:2027-01-01 22:16:49.922 Df HyperHLE[41034:50fad] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
-155:2027-01-01 22:16:49.980 Df HyperHLE[41034:50fad] [com.apple.gamecontroller:Session] Connected devices changed (2 added, 0 removed) -> [2] {(
-159:2027-01-01 22:16:49.986 Df HyperHLE[41034:50fad] [com.apple.gamecontroller:Session] Connected devices changed (0 added, 0 removed) -> [2] {(
-163:2027-01-01 22:16:49.987 Df HyperHLE[41034:50fad] [com.apple.gamecontroller:Session] Connected devices changed (0 added, 0 removed) -> [2] {(
-167:2027-01-01 22:16:49.987 A  HyperHLE[41034:50fad] (GameControllerFoundation) [HID Event System Client] Activate
-168:2027-01-01 22:16:49.988 Df HyperHLE[41034:50fad] [com.apple.UIKit:EventDeferring] [0x600002907330] Scene target of event deferring environments did update: scene: 0x10640aa30; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
-169:2027-01-01 22:16:49.988 Df HyperHLE[41034:50fad] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10640aa30; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
-170:2027-01-01 22:16:49.991 Df HyperHLE[41034:50fad] (UIKitCore) Unbalanced calls to begin/end appearance transitions for <SDL_uikitviewcontroller: 0x108013a00>.
-171:2027-01-01 22:16:49.992 Df HyperHLE[41034:50fad] (UIKitCore) Unbalanced calls to begin/end appearance transitions for <SDL_uikitviewcontroller: 0x108013a00>.
+3:2027-01-01 23:26:52.876 Df HyperHLE[95783:395ce] [com.apple.xpc:connection] [0x110904720] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+4:2027-01-01 23:26:52.881 A  HyperHLE[95783:395ce] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+5:2027-01-01 23:26:52.887 Df HyperHLE[95783:395cd] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+6:2027-01-01 23:26:52.887 Df HyperHLE[95783:395cd] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+7:2027-01-01 23:26:52.888 Df HyperHLE[95783:395cd] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002109d60>
+8:2027-01-01 23:26:52.888 Df HyperHLE[95783:395cd] [com.apple.runningboard:connection] Initializing connection
+9:2027-01-01 23:26:52.888 Df HyperHLE[95783:395cd] [com.apple.runningboard:process] Removing all cached process handles
+10:2027-01-01 23:26:52.889 Df HyperHLE[95783:395ce] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+11:2027-01-01 23:26:52.889 Df HyperHLE[95783:395cd] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+12:2027-01-01 23:26:52.890 Df HyperHLE[95783:395cd] [com.apple.xpc:connection] [0x10ef04800] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+13:2027-01-01 23:26:52.896 A  HyperHLE[95783:395cf] (RunningBoardServices) didChangeInheritances
+14:2027-01-01 23:26:52.897 Df HyperHLE[95783:395ce] [com.apple.runningboard:connection] Handshake succeeded
+15:2027-01-01 23:26:52.897 Df HyperHLE[95783:395ce] [com.apple.runningboard:connection] Identity resolved as app<com.klugklug.hyperhle((null))>
+16:2027-01-01 23:26:52.901 Df HyperHLE[95783:395cd] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002109d60>
+17:2027-01-01 23:26:52.901 Df HyperHLE[95783:395cd] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001701900>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 3465 (elapsed = 0).
+18:2027-01-01 23:26:52.902 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+19:2027-01-01 23:26:52.910 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+20:2027-01-01 23:26:52.911 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+21:2027-01-01 23:26:52.912 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+22:2027-01-01 23:26:52.912 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+23:2027-01-01 23:26:52.915 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+24:2027-01-01 23:26:52.916 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+25:2027-01-01 23:26:52.917 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+26:2027-01-01 23:26:52.918 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+27:2027-01-01 23:26:52.918 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+28:2027-01-01 23:26:52.919 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+29:2027-01-01 23:26:52.919 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+30:2027-01-01 23:26:52.920 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+31:2027-01-01 23:26:52.920 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+32:2027-01-01 23:26:52.921 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+33:2027-01-01 23:26:52.922 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+34:2027-01-01 23:26:52.922 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+35:2027-01-01 23:26:52.924 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+36:2027-01-01 23:26:52.924 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+37:2027-01-01 23:26:52.925 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+38:2027-01-01 23:26:52.926 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+39:2027-01-01 23:26:52.926 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+40:2027-01-01 23:26:52.927 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+41:2027-01-01 23:26:52.928 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+42:2027-01-01 23:26:53.054 Df HyperHLE[95783:3959d] (libMobileGestalt.dylib) No persisted cache on this platform.
+43:2027-01-01 23:26:53.056 Df HyperHLE[95783:395cf] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+44:2027-01-01 23:26:53.058 Df HyperHLE[95783:395cf] [com.apple.xpc:connection] [0x11080f610] activating connection: mach=false listener=false peer=false name=(anonymous)
+45:2027-01-01 23:26:53.064 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+46:2027-01-01 23:26:53.064 Df HyperHLE[95783:3959d] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+47:2027-01-01 23:26:53.065 Df HyperHLE[95783:3959d] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+48:2027-01-01 23:26:53.067 Df HyperHLE[95783:3959d] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+49:2027-01-01 23:26:53.071 Df HyperHLE[95783:3959d] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x6000002027a0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+50:2027-01-01 23:26:53.071 Df HyperHLE[95783:3959d] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x60000300c000 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+51:2027-01-01 23:26:53.071 Df HyperHLE[95783:3959d] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x60000300c000 com.apple.frontboard.systemappservices> sent handshake
+52:2027-01-01 23:26:53.072 Df HyperHLE[95783:3959d] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x6000002035e0>
+53:2027-01-01 23:26:53.076 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+54:2027-01-01 23:26:53.078 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+55:2027-01-01 23:26:53.083 Df HyperHLE[95783:3959d] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x10ee081f0> for initial
+56:2027-01-01 23:26:53.084 Df HyperHLE[95783:3959d] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x10ee081f0> for CADisplay KVO
+57:2027-01-01 23:26:53.086 Df HyperHLE[95783:3959d] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+58:2027-01-01 23:26:53.086 Df HyperHLE[95783:3959d] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+59:2027-01-01 23:26:53.087 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+60:2027-01-01 23:26:53.088 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+61:2027-01-01 23:26:53.088 Df HyperHLE[95783:395cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+62:2027-01-01 23:26:53.095 Df HyperHLE[95783:3959d] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+63:2027-01-01 23:26:53.096 Df HyperHLE[95783:3959d] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+64:2027-01-01 23:26:53.096 Df HyperHLE[95783:3959d] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+65:2027-01-01 23:26:53.096 Df HyperHLE[95783:3959d] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+66:2027-01-01 23:26:53.098 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+67:2027-01-01 23:26:53.099 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+68:2027-01-01 23:26:53.101 Df HyperHLE[95783:3959d] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+69:2027-01-01 23:26:53.101 Df HyperHLE[95783:3959d] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+70:2027-01-01 23:26:53.101 Df HyperHLE[95783:3959d] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+71:2027-01-01 23:26:53.105 Df HyperHLE[95783:3959d] [com.apple.app_launch_measurement:ApplicationLaunch] alm_acquire_pageins_recording_assertion: acquired pageins recording assertion!
+72:2027-01-01 23:26:53.106 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x7ff84085a070>
+73:2027-01-01 23:26:53.107 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x600002109d60>
+74:2027-01-01 23:26:53.107 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002109d60>
+75:2027-01-01 23:26:53.107 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017130c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 3465 (elapsed = 0).
+76:2027-01-01 23:26:53.107 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+77:2027-01-01 23:26:53.108 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+78:2027-01-01 23:26:53.110 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+79:2027-01-01 23:26:53.110 Df HyperHLE[95783:3959d] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002902060>; with scene: <UIWindowScene: 0x11080b490>
+80:2027-01-01 23:26:53.111 Df HyperHLE[95783:3959d] [com.apple.BacklightServices:scenes] 0x600000c18030 setDelegate:<0x600000c10e10 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.klugklug.hyperhle-default
+81:2027-01-01 23:26:53.112 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+82:2027-01-01 23:26:53.112 Df HyperHLE[95783:3959d] [com.apple.UIKit:EventDeferring] [0x600002910930] Initialized with scene: <UIWindowScene: 0x11080b490>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002145c0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+83:2027-01-01 23:26:53.113 Df HyperHLE[95783:3959d] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+84:2027-01-01 23:26:53.113 Df HyperHLE[95783:3959d] [com.apple.xpc:connection] [0x10ee0a4f0] activating connection: mach=false listener=false peer=false name=(anonymous)
+85:2027-01-01 23:26:53.116 Df HyperHLE[95783:3959d] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260d8c0; process scope; status: target> was:none
+86:2027-01-01 23:26:53.116 Df HyperHLE[95783:395ce] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+87:2027-01-01 23:26:53.117 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+88:2027-01-01 23:26:53.117 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x11080b490; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
+89:2027-01-01 23:26:53.117 Df HyperHLE[95783:3959d] [com.apple.UIKit:EventDeferring] [0x600002910930] Scene target of event deferring environments did update: scene: 0x11080b490; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+90:2027-01-01 23:26:53.118 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x11080b490; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
+91:2027-01-01 23:26:53.118 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c10d80: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+92:2027-01-01 23:26:53.118 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+93:2027-01-01 23:26:53.118 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x11080b490; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x11080b490: Window scene became target of keyboard environment
+94:2027-01-01 23:26:53.119 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+95:2027-01-01 23:26:53.120 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+96:2027-01-01 23:26:53.122 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+97:2027-01-01 23:26:53.124 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+98:2027-01-01 23:26:53.124 Df HyperHLE[95783:3959d] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: AF01102C-1F15-4CAF-AC41-AA036489F12B
+99:2027-01-01 23:26:53.125 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+100:2027-01-01 23:26:53.125 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+101:2027-01-01 23:26:53.126 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+102:2027-01-01 23:26:53.126 Df HyperHLE[95783:3959d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+103:2027-01-01 23:26:53.127 Df HyperHLE[95783:395cf] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+104:2027-01-01 23:26:53.128 Df HyperHLE[95783:395cf] [com.apple.xpc:session] [0x600002112710] Session created.
+105:2027-01-01 23:26:53.128 Df HyperHLE[95783:395cf] [com.apple.xpc:session] [0x600002112710] Session created from connection [0x11080ba90]
+106:2027-01-01 23:26:53.129 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+107:2027-01-01 23:26:53.129 Df HyperHLE[95783:395cf] [com.apple.xpc:connection] [0x11080ba90] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+108:2027-01-01 23:26:53.129 Df HyperHLE[95783:395cf] [com.apple.xpc:session] [0x600002112710] Session activated
+109:2027-01-01 23:26:53.131 Df HyperHLE[95783:395cf] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
+110:2027-01-01 23:26:53.131 Df HyperHLE[95783:3959d] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [2A91CF54-93D8-4FC4-B3C8-EA94B73A9C59] (reporting strategy default)>
+111:2027-01-01 23:26:53.132 Df HyperHLE[95783:3959d] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [A7284BD8-ABCE-4BF5-88DA-408CD938B5AA] (reporting strategy default)>
+112:2027-01-01 23:26:53.132 Df HyperHLE[95783:3959d] [com.apple.network:activity] Set activity <nw_activity 50:1 [2A91CF54-93D8-4FC4-B3C8-EA94B73A9C59] (reporting strategy default)> as the global parent
+113:2027-01-01 23:26:53.133 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+114:2027-01-01 23:26:53.133 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x600001701900>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 3465 (elapsed = 0), _expireHandler: (null)
+115:2027-01-01 23:26:53.133 E  HyperHLE[95783:395cf] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+116:2027-01-01 23:26:53.133 Df HyperHLE[95783:3959d] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002109d60> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x600001701900>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 3465 (elapsed = 0))
+117:2027-01-01 23:26:53.134 Df HyperHLE[95783:3959d] [com.apple.KeyboardArbiter:Client] startConnection
+118:2027-01-01 23:26:53.135 Df HyperHLE[95783:3959d] [com.apple.xpc:connection] [0x110809fe0] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+119:2027-01-01 23:26:53.288 A  HyperHLE[95783:395cd] (RunningBoardServices) didChangeInheritances
+120:2027-01-01 23:26:53.300 A  HyperHLE[95783:395cd] (RunningBoardServices) didChangeInheritances
+121:2027-01-01 23:26:53.406 A  HyperHLE[95783:395ce] (RunningBoardServices) didChangeInheritances
+122:2027-01-01 23:26:53.503 Df HyperHLE[95783:3959d] [com.apple.gamecontroller:Session] Creating the shared game controller session...
+123:2027-01-01 23:26:53.554 Df HyperHLE[95783:3959d] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260da40; process scope; status: target> was:none
+124:2027-01-01 23:26:53.554 A  HyperHLE[95783:3959d] (GameController) [GCDeviceSession] Activate
+125:2027-01-01 23:26:53.615 Df HyperHLE[95783:395ce] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+126:2027-01-01 23:26:53.615 Df HyperHLE[95783:395ce] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x6000017130c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 3465 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x7ff84085a070>
+127:2027-01-01 23:26:53.615 Df HyperHLE[95783:395ce] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002109d60> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x6000017130c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 3465 (elapsed = 1))
+128:2027-01-01 23:26:53.615 Df HyperHLE[95783:395ce] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002109d60> for task identifier: 2
+129:2027-01-01 23:26:53.726 Df HyperHLE[95783:395ce] [com.apple.xpc:connection] [0x110809b80] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+130:2027-01-01 23:26:53.966 Df HyperHLE[95783:3959d] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+131:2027-01-01 23:26:53.966 Df HyperHLE[95783:3959d] [com.apple.xpc:connection] [0x1108096d0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+132:2027-01-01 23:26:53.967 Df HyperHLE[95783:3959d] [com.apple.runningboard:process] Hit the server for a process handle 1e8afc7d00017627 that resolved to: [app<com.klugklug.hyperhle((null))>:95783]
+133:2027-01-01 23:26:53.970 Df HyperHLE[95783:3959d] [com.apple.UIKit:Orientation] <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B) Scene updated orientation preferences: none -> ( Pu )
+134:2027-01-01 23:26:53.982 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+135:2027-01-01 23:26:53.982 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x11080b490: Window became key in scene: SDL_uikitwindow: 0x1108097e0; contextId: 0x3648538A: reason: UIWindowScene: 0x11080b490: Window requested to become key in scene: 0x1108097e0
+136:2027-01-01 23:26:53.983 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x11080b490; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x1108097e0; reason: UIWindowScene: 0x11080b490: Window requested to become key in scene: 0x1108097e0
+137:2027-01-01 23:26:53.983 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Window did become application key: SDL_uikitwindow: 0x1108097e0; contextId: 0x3648538A; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
+138:2027-01-01 23:26:53.983 Df HyperHLE[95783:3959d] [com.apple.UIKit:EventDeferring] [0x600002910930] Begin local event deferring requested for token: 0x600002604600; environments: 1; reason: UIWindowScene: 0x11080b490: Begin event deferring in keyboardFocus for window: 0x1108097e0
+139:2027-01-01 23:26:53.990 Df HyperHLE[95783:395ce] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+140:2027-01-01 23:26:53.995 Df HyperHLE[95783:395d2] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260d8c0; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default; status: ancestor> was:target
+141:2027-01-01 23:26:54.096 E  HyperHLE[95783:395f8] [com.apple.locationd.Core:Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no s
+142:2027-01-01 23:26:54.105 A  HyperHLE[95783:395f8] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+143:2027-01-01 23:26:54.293 A  HyperHLE[95783:395d2] (RunningBoardServices) didChangeInheritances
+144:2027-01-01 23:26:58.364 Df HyperHLE[95783:3959d] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: AF01102C-1F15-4CAF-AC41-AA036489F12B
+145:2027-01-01 23:26:58.367 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+146:2027-01-01 23:26:58.368 Df HyperHLE[95783:3959d] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+147:2027-01-01 23:26:58.415 Df HyperHLE[95783:3959d] [com.apple.xpc:connection] [0x110820c90] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+148:2027-01-01 23:26:58.489 Df HyperHLE[95783:3959d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x11080b490> (AF01102C-1F15-4CAF-AC41-AA036489F12B)
+149:2027-01-01 23:26:58.489 Df HyperHLE[95783:3959d] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.klugklug.hyperhle-default  persistentID: AF01102C-1F15-4CAF-AC41-AA036489F12B
+150:2027-01-01 23:26:58.490 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+151:2027-01-01 23:26:58.490 Df HyperHLE[95783:3959d] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+152:2027-01-01 23:26:58.491 Df HyperHLE[95783:3959d] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+153:2027-01-01 23:26:58.491 A  HyperHLE[95783:3959d] (GameController) Notify ApplicationDidBecomeActive
+154:2027-01-01 23:26:58.526 Df HyperHLE[95783:3959d] [com.apple.gamecontroller:Session] Connected devices changed (2 added, 0 removed) -> [2] {(
+158:2027-01-01 23:26:58.528 Df HyperHLE[95783:3959d] [com.apple.gamecontroller:Session] Connected devices changed (0 added, 0 removed) -> [2] {(
+162:2027-01-01 23:26:58.528 Df HyperHLE[95783:3959d] [com.apple.gamecontroller:Session] Connected devices changed (0 added, 0 removed) -> [2] {(
+166:2027-01-01 23:26:58.528 A  HyperHLE[95783:3959d] (GameControllerFoundation) [HID Event System Client] Activate
+167:2027-01-01 23:26:58.529 Df HyperHLE[95783:3959d] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+168:2027-01-01 23:26:58.529 Df HyperHLE[95783:3959d] [com.apple.UIKit:EventDeferring] [0x600002910930] Scene target of event deferring environments did update: scene: 0x11080b490; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+169:2027-01-01 23:26:58.529 Df HyperHLE[95783:3959d] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x11080b490; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.klugklug.hyperhle-default
+170:2027-01-01 23:26:58.531 Df HyperHLE[95783:3959d] (UIKitCore) Unbalanced calls to begin/end appearance transitions for <SDL_uikitviewcontroller: 0x111010a00>.
+171:2027-01-01 23:26:58.533 Df HyperHLE[95783:3959d] (UIKitCore) Unbalanced calls to begin/end appearance transitions for <SDL_uikitviewcontroller: 0x111010a00>.
