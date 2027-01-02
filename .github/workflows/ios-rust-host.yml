@@ -80,6 +80,10 @@ jobs:
           echo "Submodules: ${{ steps.submodule_cache.outputs.cache-hit }}"
           echo "CMake: ${{ steps.cmake_cache.outputs.cache-hit }}"
           echo "Cargo: ${{ steps.cargo_cache.outputs.cache-hit }}"
+      - name: Age checkout files for restored Cargo and CMake caches
+        run: |
+          find . -path ./.git -prune -o -path ./build -prune -o \
+            -type f -exec touch -t 200001010000 {} +
       - name: Build and verify arm64 device app
         run: bash platform/ios/scripts/ci-rust-host.sh device
       - uses: actions/upload-artifact@v4
@@ -153,6 +157,10 @@ jobs:
           echo "Submodules: ${{ steps.submodule_cache.outputs.cache-hit }}"
           echo "CMake: ${{ steps.cmake_cache.outputs.cache-hit }}"
           echo "Cargo: ${{ steps.cargo_cache.outputs.cache-hit }}"
+      - name: Age checkout files for restored Cargo and CMake caches
+        run: |
+          find . -path ./.git -prune -o -path ./build -prune -o \
+            -type f -exec touch -t 200001010000 {} +
       - name: Build, launch and test simulator app
         run: bash platform/ios/scripts/ci-rust-host.sh simulator
       - uses: actions/upload-artifact@v4
